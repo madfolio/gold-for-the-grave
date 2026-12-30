@@ -24,7 +24,8 @@ An original, standalone tabletop adventure for 3–6 level-4 characters. The par
 
 ### Dungeon Master — contains spoilers
 
-- [Live DM control panel](dm/index.html)
+- [Live DM control panel](https://madfolio.github.io/gold-for-the-grave/dm/)
+- [DM scene gallery](https://madfolio.github.io/gold-for-the-grave/dm/imagery.html) · [Offline scene art PDF](https://madfolio.github.io/gold-for-the-grave/print/scene-art.pdf)
 - [Play-day plan](dm/playday.md) — read this before running
 - [Printable DM play pack](print/dm-play-pack.pdf) and [six character sheets](print/player-character-sheets.pdf)
 - [Complete adventure](dm/adventure.md)
@@ -37,17 +38,15 @@ An original, standalone tabletop adventure for 3–6 level-4 characters. The par
 
 ## Run the interactive pages
 
-No build or account is required. The printable packs work offline with a kitchen timer. To use the interactive pages, from the repository directory run:
+**No installation, Python, terminal, build or account is required.** Open the [live DM control panel](https://madfolio.github.io/gold-for-the-grave/dm/) in your normal browser, select the party size and start the timer after the briefing. Share the [player page](https://madfolio.github.io/gold-for-the-grave/) with the group.
 
-```sh
-python3 -m http.server 8000
-```
+Open the player countdown using the **Player display** button in the DM panel. It synchronises the countdown, recovered gold count and selected illustration when both tabs use the same browser, device and site. On a separate device, show or screen-share the DM’s player display instead. The DM's private notes and encounter data are not shown there; the public repository itself still contains spoilers.
 
-Open http://localhost:8000/ for players and http://localhost:8000/dm/ for the DM. Open the player countdown from the DM panel on another tab or window **in the same browser and origin**. The countdown, selected illustration and gold recovery count synchronise through local storage; the DM's private notes, enemy HP and future events are not rendered in the player view. This is not a networking or security system. A remote player needs a screen share or the DM to display the countdown. The core game works from the Markdown documents with a kitchen timer, too.
+For imagery, use the [DM scene gallery](https://madfolio.github.io/gold-for-the-grave/dm/imagery.html) and tap any picture to open it at full size. Download the [scene art PDF](https://madfolio.github.io/gold-for-the-grave/print/scene-art.pdf), [DM play pack](https://madfolio.github.io/gold-for-the-grave/print/dm-play-pack.pdf) and [character sheets](https://madfolio.github.io/gold-for-the-grave/print/player-character-sheets.pdf) before the session for an entirely offline fallback using a phone or kitchen timer.
 
 The default countdown begins only when the DM presses Start. A local-midnight option aligns the deadline to the next local midnight (available when 45–180 real minutes remain). In local-midnight mode, pausing the game does not extend the actual deadline. Export/import the local session as JSON if desired. A reset requires confirmation and clears only the local adventure session. Browser storage is local to the device; it is not deployed to a server.
 
-## Test the timer and cargo logic
+## Optional developer testing (not needed for play)
 
 ```sh
 node --test tests/*.test.js

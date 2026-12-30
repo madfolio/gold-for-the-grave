@@ -8,12 +8,12 @@ If you want the adventure's climax to coincide with **actual midnight**, complet
 
 ## Five minutes before everyone sits down
 
-- Open the DM dashboard and select the actual number of active heroes. Keep the player screen or a phone timer visible.
+- Open the [DM dashboard](https://madfolio.github.io/gold-for-the-grave/dm/) in a normal browser and select the actual number of active heroes. No installation or scripts are required. Keep the player screen or a phone timer visible.
 - Open or print the character sheets, the [DM play pack](../print/dm-play-pack.pdf) and the [player character sheets](../print/player-character-sheets.pdf). No internet is needed once downloaded.
 - If using paper, write six boxes numbered I–VI; start them all in the carriage at the Crown Vault. Mark each off only when aboard the Red Kite.
 - Put a d20, d6 and d8 within reach, plus other dice if available. The dashboard includes all standard dice; a phone dice roller works too. If using only ordinary six-sided dice, use a digital d20 for attack and save rolls and digital damage dice when needed.
 - Choose real or fictional midnight. Do not start ticking while people are choosing their characters.
-- Lay out the ship/city cover and scene images. Show them one at a time as players advance; keep the later scenes and boss private.
+- Open the [DM scene gallery](https://madfolio.github.io/gold-for-the-grave/dm/imagery.html) in a separate tab; tap any illustration to show the full-size image. Download the [offline scene art PDF](../print/scene-art.pdf) if internet access is unreliable. Show the pictures one at a time as players advance; keep the later scenes and boss private.
 - Give the group two shared healing draughts (2d4 + 2 HP each, action to administer).
 
 ### Suggested party composition

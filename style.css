@@ -8,3 +8,7 @@
 [hidden]{display:none!important}
 
 .live-cue{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}.live-cue>p{margin:0 0 8px}.live-cue #live-next{color:var(--gold);font-weight:650}.live-cue .alert-panel p{margin:5px 0 10px}
+
+/* DM scene art: uncropped illustrations, large touch targets and a simple mobile grid. */
+.gallery{padding-block:28px 48px}.gallery-header{margin-bottom:26px}.gallery-header h1{margin:.2rem 0 .6rem}.gallery-header p{max-width:76ch}.scene-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.scene-gallery figure{margin:0;min-width:0;border:1px solid var(--line);background:var(--panel);border-radius:9px;overflow:hidden}.scene-gallery figure a{display:block}.scene-gallery figure a:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}.scene-gallery figure a:hover{outline:2px solid var(--gold);outline-offset:-2px}.scene-gallery img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0c141a}.scene-gallery figcaption{padding:14px 16px}.scene-gallery h3{margin:0 0 4px}.scene-gallery p{margin:0;font-size:.9rem;color:var(--muted)}.scene-gallery figure:first-child{grid-column:1/-1}.scene-gallery figure:first-child img{max-height:70vh;aspect-ratio:auto}
+@media(max-width:620px){.scene-gallery{grid-template-columns:1fr;gap:12px}.gallery-header .actions{align-items:stretch}.gallery-header .actions>a{flex:1 1 auto}.scene-gallery figcaption{padding:12px}}

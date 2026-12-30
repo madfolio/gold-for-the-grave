@@ -44,7 +44,7 @@ The gold is real; it is not secretly a curse, an illusion or a key to a puzzle. 
 1. Open the DM panel, choose party size and duration. If using actual midnight, make sure the available time is 45–180 minutes. The standard budget is 120 minutes.
 2. Open the player countdown in another tab or on a second screen via the same browser. You may instead use a physical timer.
 3. Have the six chest tracker ready; mark them all as Carriage. Convoy at Crown Vault, defender ship moored. 
-4. Print or open the [run sheet](run-sheet.md), [encounters](encounters.md), [bestiary](bestiary.md), and [maps](../maps/battlefields.md). Select the first illustration.
+4. Print or open the [run sheet](run-sheet.md), [encounters](encounters.md), [bestiary](bestiary.md), and [maps](../maps/battlefields.md). Open the [scene gallery](imagery.html) or download the [scene art PDF](../print/scene-art.pdf); select the first illustration. No scripts are needed for play.
 5. Distribute the six original character sheets, or ask for armor class, hit points, attack modifier and key abilities from standard PCs. With fewer than six players, either leave the extras behind as ship crew or let experienced players run one additional PC. Balance by active PCs, not number of people at the table.
 6. Give the party a sketch of the route and two shared healing draughts (2d4 + 2 HP each, action to drink or administer). Give them a coil of common rope and a visible set of hand signals for the Red Kite.
 7. Discuss boundaries for undead, death and violence. Keep the action adventurous, not a simulation of graphic or real-world atrocities.

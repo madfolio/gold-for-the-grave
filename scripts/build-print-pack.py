@@ -224,3 +224,38 @@ for page,h in enumerate(heroes,1):
     finish(c,y,h['name'])
 c.save()
 print('Wrote',OUT/'dm-play-pack.pdf','and',OUT/'player-character-sheets.pdf')
+
+# Offline scene art. Each scene gets a clean landscape page for tablet display.
+# Published with the adventure; the Dungeon Master never needs to run this script.
+from reportlab.lib.pagesizes import landscape
+sw, sh = landscape(A4)
+scenes = [
+    ('Skallhaven','assets/cover.webp'),
+    ('Saltbreak Gate','assets/scenes/gate.webp'),
+    ('Crown Vault','assets/scenes/vault.webp'),
+    ('Chain Bridge','assets/scenes/bridge.webp'),
+    ('King’s Quay','assets/scenes/quay.webp'),
+    ('The Widow’s Crown','assets/scenes/king.webp'),
+    ('The last bell','assets/scenes/extraction.webp'),
+]
+art = canvas.Canvas(str(OUT/'scene-art.pdf'), pagesize=(sw,sh), pageCompression=1)
+art.setTitle('Gold for the Grave - Scene art')
+for title,path in scenes:
+    # Never crop or obscure the illustration; scale to the available landscape page.
+    img=Image.open(ROOT/path).convert('RGB')
+    img.thumbnail((1200,850),Image.Resampling.LANCZOS)
+    buf=BytesIO()
+    img.save(buf,format='JPEG',quality=75,optimize=True)
+    buf.seek(0)
+    art.setFillColor(HexColor('#101b24'));art.rect(0,0,sw,sh,stroke=0,fill=1)
+    art.setFillColor(HexColor('#f4eddb'));art.setFont('Title',22)
+    art.drawString(24,sh-36,title)
+    art.setFillColor(HexColor('#e5bc70'));art.setFont('Bold',9)
+    art.drawRightString(sw-24,sh-33,'GOLD FOR THE GRAVE')
+    availw,availh=sw-48,sh-84
+    factor=min(availw/img.width,availh/img.height)
+    iw,ih=img.width*factor,img.height*factor
+    art.drawImage(ImageReader(buf),(sw-iw)/2,16+(availh-ih)/2,width=iw,height=ih)
+    art.showPage()
+art.save()
+print('Wrote',OUT/'scene-art.pdf')
