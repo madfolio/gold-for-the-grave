@@ -1,0 +1,18 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101b24"><title>Year-Turn Countdown — Gold for the Grave</title><link rel="stylesheet" href="../style.css"></head>
+<body><main class="clock-wall"><img id="scene-image" src="../assets/cover.webp" alt="Skallhaven at dusk"><div class="clock-overlay"><div class="eyebrow">The Year-Turn Bell</div><h1 id="scene-title">Gold for the Grave</h1><div class="clock-panel"><div><div id="status">Waiting for the DM</div><div id="timer" class="timer" role="timer" aria-label="Time remaining">02:00:00</div></div><div><div class="small" style="color:inherit">Gold secured</div><div class="big-count"><span id="gold-count">0</span> / 6</div></div></div><div class="bar" aria-hidden="true"><i id="gold-bar" class="good" style="width:0%"></i></div><p id="message">Get the gold aboard the Red Kite before midnight.</p><div class="actions no-print"><a class="btn" href="../">Player briefing</a><button id="fullscreen" type="button">Full screen</button></div></div></main>
+<script src="../raid-core.js"></script><script>
+"use strict";
+const C=RaidCore,$=id=>document.getElementById(id);const store=(()=>{try{return localStorage;}catch(_){return null;}})();let state=C.load(store),shownScene=null;
+function update(){
+ const s=state,ms=C.remaining(s),n=C.recovered(s),current=C.SCENES[s.publicScene]||C.SCENES.cover;
+ $("timer").textContent=C.format(ms);$("timer").classList.toggle("urgent",ms<=s.durationMs/6&&s.status!=="ready");$("timer").classList.toggle("expired",ms===0);
+ $("gold-count").textContent=n;$("gold-bar").style.width=(n/6*100)+"%";
+ if(shownScene!==s.publicScene){$("scene-image").src="../"+current.image;$("scene-image").alt=current.alt;$("scene-title").textContent=current.title;shownScene=s.publicScene;}
+ const ended=s.status==="complete"||s.status==="expired"||(s.status==="running"&&ms===0);
+ $("status").textContent=s.status==="ready"?"Waiting for the DM":s.status==="paused"?(s.midnightMode?"Game paused; midnight fixed":"Clock paused"):s.status==="complete"?"The Red Kite sails":ended?"Midnight — the year has turned":"Time until midnight";
+ $("message").textContent=ended?(n===6?"The whole treasury is aboard. Happy New Year!":n+" chests secured. The old year is gone."):s.status==="paused"?"The DM will resume the mission.":"Get the gold aboard the Red Kite before midnight.";
+}
+window.addEventListener("storage",e=>{if(e.key===C.KEY||e.key===null){state=C.load(store);update();}});
+setInterval(()=>{state=C.load(store);update();},500);update();
+$("fullscreen").addEventListener("click",async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch(_){$("fullscreen").textContent="Full screen unavailable";}});
+</script></body></html>

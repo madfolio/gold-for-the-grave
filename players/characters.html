@@ -1,0 +1,23 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Strike crew — Gold for the Grave</title><link rel="stylesheet" href="../style.css"></head>
+<body><header class="wrap nav"><a class="brand" href="../">Gold for the Grave</a><nav aria-label="Main navigation"><a href="briefing.html">Briefing</a><a href="clock.html">Countdown</a><a href="../dm/">DM only</a></nav></header>
+<main class="narrow doc"><div class="no-print"><div class="row space"><h1>Choose your raider</h1><button id="print" class="primary" type="button">Print all six</button></div><p>Original quick-play level-4 character sheets. The abilities below are streamlined homebrew rules, not full published class tables. Proficiency +2; listed modifiers already include it where relevant.</p><details class="panel"><summary>Common quick-play rules</summary><ul><li>Move up to speed, take one action, a listed bonus action, one free object interaction, and one reaction per round.</li><li>Roll d20 + attack modifier against AC; then roll damage. Natural 20 doubles damage dice (not fixed modifiers); natural 1 misses. Advantage takes the higher of two d20s, disadvantage the lower.</li><li>At 0 HP fall unconscious. On your turns roll death saves: 10+ success, below 10 failure; natural 1 two failures, natural 20 restore 1 HP. Three successes stabilise, three failures die. Healing restores consciousness.</li><li>One chest occupies one hand and may be picked up as a free object interaction. Two occupy both hands and reduce speed by 10 ft. Dropping one is an interaction; passing to an adjacent willing ally is an action.</li><li>Per-scene and per-mission abilities refresh only as stated. An optional five-real-minute breather allows one hit die + Con modifier, not a full short rest.</li></ul></details><div class="route" id="selector" aria-label="Choose a character"></div></div><div id="sheets"></div></main>
+<footer class="wrap footer"><a href="../">Back to the adventure</a><span>Print one sheet per player, or use your browser to print all six.</span></footer>
+<script src="heroes.js"></script><script>
+"use strict";
+const mk=(tag,text,cls,attrs={})=>{const e=document.createElement(tag);if(text!==undefined&&text!==null)e.textContent=text;if(cls)e.className=cls;Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));return e;};
+const add=(parent,...children)=>children.forEach(c=>parent.append(c));
+const signed=n=>(n>=0?"+":"")+n;
+for(const h of HEROES){
+ const link=mk("a",h.name,"btn",{href:"#"+h.id});document.getElementById("selector").append(link);
+ const card=mk("section",null,"character",{id:h.id});const head=mk("div",null,"character-head");
+ const intro=mk("div");add(intro,mk("div",h.role,"eyebrow"),mk("h2",h.name),mk("p",h.background),mk("p","New Year's resolution: "+h.resolution,"small"));
+ add(head,mk("img",null,null,{src:"../assets/portraits/"+h.portrait+".webp",alt:"Portrait of "+h.name}),intro);card.append(head);
+ const stats=mk("div",null,"stats");for(const [label,value] of [["AC",h.ac],["Max HP",h.hp],["Speed",h.speed+" ft."],["Initiative",signed(h.initiative)],["Hit die",h.hitDie]]){const s=mk("div",null,"stat");add(s,mk("small",label),mk("strong",value));stats.append(s);}card.append(stats);
+ const ability=mk("div",null,"abilities");for(const [k,v] of Object.entries(h.abilities)){const s=mk("div",null,"stat");add(s,mk("small",k),mk("strong",signed(v)));ability.append(s);}card.append(ability);
+ add(card,mk("p","Saving throws: "+h.saves,"small"),mk("p","Skills: "+h.skills,"small"),mk("div","Current HP: ______ / "+h.hp+"    Death saves: ○ ○ ○ / ○ ○ ○    Resources: __________","hpwrite"));
+ const columns=mk("div",null,"character-two"),left=mk("div"),right=mk("div");left.append(mk("h3","Attacks"));const attack=mk("ul");for(const [n,d] of h.attacks){const li=mk("li");add(li,mk("strong",n+": "),document.createTextNode(d));attack.append(li);}left.append(attack);
+ add(left,mk("h3","Equipment"),mk("p",h.equipment,"small"),mk("h3","At the table"),mk("p",h.tactics));
+ right.append(mk("h3","Abilities"));const features=mk("ul");for(const [n,d] of h.features){const li=mk("li");add(li,mk("strong",n+": "),document.createTextNode(d));features.append(li);}right.append(features);add(columns,left,right);card.append(columns);document.getElementById("sheets").append(card);
+}
+document.getElementById("print").addEventListener("click",()=>window.print());
+</script></body></html>
