@@ -18,6 +18,26 @@ test("loading preserves secured, missing and carried boxes",()=>{let s=C.start(C
 test("blocked, boarded ship does not receive or evacuate cargo by default",()=>{let s=C.start(C.newState(),START);s.ship="boarded";for(let i=1;i<=5;i++)s=C.acknowledge(s,i,true,START+i*20*M);assert.equal(s.ship,"boarded");assert.ok(s.boxes.every(b=>b.location==="carriage"));});
 test("manual alarm acknowledgment has no movement side effect, no duplicates",()=>{let s=C.start(C.newState(),START);assert.equal(C.acknowledge(s,1,true,START+1),s);assert.throws(()=>C.acknowledge(s,2,true,START+40*M),/earlier/);s=C.acknowledge(s,1,false,START+20*M);assert.equal(s.convoy,"vault");assert.equal(C.acknowledge(s,1,true,START+30*M),s);});
 test("pressure reserves are capped, tied to two alarms, one per scene",()=>{let s=C.start(C.newState(),START);assert.equal(C.reserve(s,"gate",START+10*M),s);s=C.reserve(s,"gate",START+40*M);assert.equal(s.reservesUsed,1);assert.equal(s.enemies.length,2);assert.equal(C.reserve(s,"vault",START+45*M),s);assert.equal(C.reserve(s,"gate",START+80*M),s);s=C.reserve(s,"quay",START+80*M);assert.equal(s.reservesUsed,2);assert.equal(C.reserve(s,"king",START+90*M),s);});
-test("party size scales bosses and roster; quay and ship same composition",()=>{const small=C.roster("quay",3),large=C.roster("quay",6);assert.equal(small.find(x=>x.type==="king").hp,55);assert.equal(large.find(x=>x.type==="king").hp,85);assert.equal(small.length,3);assert.equal(large.length,7);assert.deepEqual(C.roster("quay",4).map(x=>x.type),C.roster("king",4).map(x=>x.type));assert.ok(C.roster("gate",6,true).length<C.roster("gate",6,false).length);});
+test("party size scales bosses and roster; quay and ship same composition",()=>{const small=C.roster("quay",3),large=C.roster("quay",6);assert.equal(small.find(x=>x.type==="king").hp,55);assert.equal(large.find(x=>x.type==="king").hp,85);assert.equal(small.length,3);assert.equal(large.length,6);assert.deepEqual(C.roster("quay",4).map(x=>x.type),C.roster("king",4).map(x=>x.type));assert.ok(C.roster("gate",6,true).length<C.roster("gate",6,false).length);});
 test("timer display rounds remaining fractions safely and stays nonnegative",()=>{assert.equal(C.format(1),"00:00:01");assert.equal(C.format(120*M),"02:00:00");assert.equal(C.format(-360),"00:00:00");});
 test("state persistence rejects malformed state, preserves valid state",()=>{let data=null;const storage={getItem:()=>data,setItem:(_,v)=>data=v};assert.equal(C.load(storage).status,"ready");let s=C.start(C.newState(),START);s=C.setBox(s,3,"red-kite");assert.equal(C.save(storage,s),true);assert.deepEqual(C.load(storage),s);data='{"version":1}';assert.equal(C.load(storage).status,"ready");});
+
+test("live cues respect the state of an intercepted convoy",()=>{
+ let s=C.start(C.newState(),START);s.convoy="captured";s.ship="boarded";
+ assert.match(C.alarmCue(s,1),/interference/);assert.match(C.alarmCue(s,3),/stays where/);assert.match(C.alarmCue(s,4),/disrupted/);assert.match(C.alarmCue(s,5),/contested/);
+ assert.match(C.alarmCue(C.newState(),1),/wheels/);
+});
+test("cargo summary counts every chest and shows captured carriage",()=>{
+ let s=C.newState();s.convoy="captured";s=C.setBox(s,1,"red-kite");s=C.setBox(s,2,"party");
+ const list=C.cargoSummary(s);
+ assert.equal(list.reduce((sum,x)=>sum+x.count,0),6);
+ assert.equal(list.find(x=>x.key==="carriage").count,4);
+ assert.match(list.find(x=>x.key==="carriage").label,/Captured/);
+});
+test("no pressure reserve after end or before raid",()=>{
+ let s=C.newState();assert.equal(C.reserve(s,"gate",START),s);
+ s=C.start(s,START);assert.equal(C.reserve(s,"gate",START+120*M),s);
+ s=C.expire(s,START+120*M);assert.equal(C.reserve(s,"gate",START+120*M),s);
+});
+
+test("six-hero roster scales total enemy HP approximately with party size",()=>{const total=n=>["gate","vault","bridge","quay"].flatMap(scene=>C.roster(scene,n)).reduce((sum,e)=>sum+e.hp,0);assert.ok(total(6)/total(5)<1.25);assert.ok(total(6)>total(5));});

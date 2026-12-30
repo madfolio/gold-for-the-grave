@@ -6,3 +6,5 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
 [hidden]{display:none!important}
+
+.live-cue{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}.live-cue>p{margin:0 0 8px}.live-cue #live-next{color:var(--gold);font-weight:650}.live-cue .alert-panel p{margin:5px 0 10px}

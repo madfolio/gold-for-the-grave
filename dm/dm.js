@@ -28,17 +28,31 @@ function clock(){
  $("midnight-availability").textContent=C.midnightWindow().available?"Available now":"Available 45–180 min before midnight";
  $("clock-hint").textContent=state.midnightMode?"Local midnight is a fixed wall-clock deadline; pausing the game cannot move midnight. Normal duration mode allows a true time pause.":"Start after the briefing. The clock keeps running in combat. Pause for real-world needs only.";
  const next=p<6?PHASE_LABEL(p+1):"No further alarms";
+ $("live-next").textContent=state.status==="complete"?"Raid ended early.":p>=6?"Midnight reached. Resolve the declared action; count the cargo.":state.status==="ready"?"First alarm: "+C.PHASES[1].title+" at "+C.format(C.threshold(state,1)):"Next alarm in "+C.format(Math.max(0,ms-C.threshold(state,p+1)))+" — "+C.PHASES[p+1].title;
  $("next-alarm").textContent=state.status==="complete"?"Raid ended early.":p>=6?"Midnight reached. Resolve the last declared action and count recovered cargo.":"Next: "+next;
- if(p!==lastPhase||state.status!==lastStatus){lastPhase=p;lastStatus=state.status;drawPhases();drawScene();}
+ if(p!==lastPhase||state.status!==lastStatus){lastPhase=p;lastStatus=state.status;drawPhases();drawScene();drawLiveCue();}
 }
 function PHASE_LABEL(i){return C.PHASES[i].title+" at "+C.format(C.threshold(state,i));}
+function drawLiveCue(){
+ const summary=C.cargoSummary(state).map(x=>x.count+" "+(x.count===1?"chest":"chests")+" — "+x.label).join(" · ");
+ $("live-gold").textContent=summary;
+ const next=C.pending(state)[0];
+ $("live-alarm").hidden=next===undefined;
+ if(next!==undefined){
+  $("live-alarm-title").textContent="Alarm: "+C.PHASES[next].title;
+  $("live-alarm-cue").textContent=C.alarmCue(state,next);
+  $("live-alarm-effect").textContent=C.PHASES[next].effect;
+  $("live-apply").onclick=()=>mutate(s=>C.acknowledge(s,next,true));
+  $("live-manual").onclick=()=>mutate(s=>C.acknowledge(s,next,false));
+ }
+}
 function drawPhases(){
  const pending=C.pending(state);$("pending-count").textContent=pending.length?pending.length+" pending":"";
  $("phases").replaceChildren();
  C.PHASES.forEach((ph,i)=>{
   const done=state.ack.some(a=>a.index===i),due=pending.includes(i);
   const root=mk("div",null,"phase"+(done?" done":due?" pending":"")),time=mk("time",C.format(C.threshold(state,i))),content=mk("div");
-  content.append(mk("h4",ph.title+(done?" ✓":"")),mk("p",ph.cue),mk("p",ph.effect));
+  content.append(mk("h4",ph.title+(done?" ✓":"")),mk("p",due?C.alarmCue(state,i):ph.cue),mk("p",ph.effect));
   if(due){const row=mk("div",null,"row"); const apply=mk("button","Apply if unimpeded","primary"),manual=mk("button","Handled manually");apply.disabled=manual.disabled=pending[0]!==i;apply.addEventListener("click",()=>mutate(s=>C.acknowledge(s,i,true)));manual.addEventListener("click",()=>mutate(s=>C.acknowledge(s,i,false)));row.append(apply,manual);content.append(row);}
   root.append(time,content);$("phases").append(root);
  });
@@ -54,7 +68,7 @@ function drawCargo(){
 function drawScene(){
  const s=C.SCENES[state.scene]||C.SCENES.gate;sel("scene",state.scene);$("preview").src="../"+s.image;$("preview").alt=s.alt;$("scene-name").textContent=s.title;$("scene-cue").textContent=s.cue||"Select a current location when ready.";$("scene-tactic").textContent=s.tactic||"Show the cover before play.";$("revealed").textContent="Showing players: "+(C.SCENES[state.publicScene]||C.SCENES.cover).title;
  const key=state.scene==="king"?"quay":state.scene;const allowed=["gate","vault","bridge","quay","king"].includes(state.scene);const phase=C.phase(state),alarm=phase>=4?4:phase>=2?2:null;
- $("reserve").disabled=!allowed||alarm===null||(state.reserveAlarms||[]).includes(alarm)||state.reservesUsed>=2||state.reserveScenes.includes(key);
+ $("reserve").disabled=!["running","paused"].includes(state.status)||phase>=6||!allowed||alarm===null||(state.reserveAlarms||[]).includes(alarm)||state.reservesUsed>=2||state.reserveScenes.includes(key);
  $("reserve-note").textContent=state.reservesUsed+"/2 reserves used"+(state.bossPulse?" · King pulse used":"");
  const boss=state.enemies.find(e=>e.type==="king");
  $("boss-pulse").disabled=state.bossPulse||!boss||boss.hp<=0||boss.hp>boss.max/2;
@@ -95,7 +109,7 @@ function draw(){
  const min=state.durationMs/60000,preset=[90,120,150].includes(min);sel("duration",preset?min:"custom");
  $("custom-field").hidden=preset;$("custom-minutes").value=Math.round(min);$("midnight").checked=state.midnightMode;sel("party-size",state.partySize);
  if(document.activeElement!==$("notes"))$("notes").value=state.notes;
- drawCargo();drawScene();drawEnemies();drawParty();drawLog();clock();drawPhases();
+ drawCargo();drawScene();drawEnemies();drawParty();drawLog();clock();drawPhases();drawLiveCue();
 }
 $("duration").addEventListener("change",()=>{const v=$("duration").value;if(v==="custom"){$("custom-field").hidden=false;$("custom-minutes").focus();}else mutate(s=>C.setDuration(s,Number(v),false));});
 $("custom-minutes").addEventListener("change",()=>mutate(s=>C.setDuration(s,Number($("custom-minutes").value),false)));

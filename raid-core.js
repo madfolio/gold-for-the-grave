@@ -170,6 +170,25 @@
     t.boxes=t.boxes.map(b=>b.location===from?(n++,{...b,location:to}):b);
     return n?addLog(t,n+" chest"+(n!==1?"s":"")+" moved to "+LOCATIONS.find(l=>l[0]===to)[1],now):s;
   }
+  function cargoSummary(s){
+    const convoy=CONVOY.find(x=>x[0]===s.convoy)?.[1]||s.convoy;
+    const ship=SHIPS.find(x=>x[0]===s.ship)?.[1]||s.ship;
+    return LOCATIONS.map(([key,label])=>{
+      const count=s.boxes.filter(b=>b.location===key).length;
+      const detail=key==="carriage"?"Carriage ("+convoy+")":key==="defender-ship"?"Widow's Crown ("+ship+")":label;
+      return {key,count,label:detail};
+    }).filter(x=>x.count>0);
+  }
+  function alarmCue(s,i){
+    const original=PHASES[i]?.cue||"";
+    // These are conditional read-aloud prompts, not extra world-state transitions.
+    if(i===1&&s.convoy!=="vault")return "A horn sounds for the convoy. Your interference has changed its departure; the carriage does not move unless its way is clear.";
+    if(i===2&&s.convoy!=="road")return "The city bells answer each other, signalling the planned bridge crossing. Keep track of the carriage where it really is.";
+    if(i===3&&!["road","bridge"].includes(s.convoy))return "A black lantern signals the convoy's expected arrival. The dock crew gathers, but the gold stays where you have left it.";
+    if(i===4&&(s.ship!=="moored"||!s.boxes.some(b=>b.location==="defender-quay"||(s.convoy==="quay"&&b.location==="carriage"))))return "The order goes out to load the gold. Your actions have disrupted the evacuation; the defenders can load only what they still control.";
+    if(i===5&&s.ship!=="moored")return "The last tide is turning. The black ship is "+(s.ship==="underway"?"already underway":s.ship==="boarded"?"still contested":s.ship==="captured"?"in your hands":"unable to sail")+". The Red Kite still leaves at midnight.";
+    return original;
+  }
   function recovered(s){return s.boxes.filter(b=>b.location==="red-kite").length;}
   function pay(s){const n=recovered(s);return 30*n+(n===6?100:0);}
   function hpFor(type,size){
@@ -182,10 +201,10 @@
     const n=clamp(Math.round(size),3,6),army=[];
     const add=(type,count)=>{for(let i=0;i<count;i++)army.push(type);};
     switch(scene){
-      case "gate": add("deckhand",n);add("guard",n===6?2:1);break;
+      case "gate": add("deckhand",n);add("guard",1);break;
       case "vault":add("deckhand",n);add("kirsa",1);break;
-      case "bridge":add("deckhand",n===3?2:n===4?3:4);add("hauler",1);if(n===6)add("guard",1);break;
-      case "quay":case "king":add("deckhand",n-1);add("king",1);if(n===6)add("guard",1);break;
+      case "bridge":add("deckhand",n===3?2:n===4?3:4);add("hauler",1);break;
+      case "quay":case "king":add("deckhand",n-1);add("king",1);break;
       case "rear":add("deckhand",n===3?1:n===6?3:2);break;
       default:break;
     }
@@ -204,6 +223,7 @@
     return t;
   }
   function reserve(s,scene,now=Date.now()){
+    if(!["running","paused"].includes(s.status)||phase(s,now)>=6)return s;
     const alarm=phase(s,now)>=4?4:phase(s,now)>=2?2:null;
     if(alarm===null||(s.reserveAlarms||[]).includes(alarm)||s.reservesUsed>=2||s.reserveScenes.includes(scene)||!["gate","vault","bridge","quay","king"].includes(scene))return s;
     const n=s.partySize===3?1:s.partySize===6?3:2;
@@ -213,5 +233,5 @@
     t.reservesUsed++;t.reserveScenes.push(key);t.reserveAlarms=[...(t.reserveAlarms||[]),alarm];
     return addLog(t,"Pressure reserve: "+n+" deckhand(s) in "+SCENES[scene].title+".",now);
   }
-  return {KEY,PHASES,LOCATIONS,CONVOY,SHIPS,SCENES,ENEMIES,HERO_HP,newState,validState,load,save,clone,clamp,id,remaining,phase,threshold,format,midnightWindow,addLog,setDuration,start,pause,expire,complete,pending,acknowledge,setBox,bulkBoxes,recovered,pay,hpFor,roster,addEnemy,reserve};
+  return {KEY,PHASES,LOCATIONS,CONVOY,SHIPS,SCENES,ENEMIES,HERO_HP,newState,validState,load,save,clone,clamp,id,remaining,phase,threshold,format,midnightWindow,addLog,setDuration,start,pause,expire,complete,pending,acknowledge,setBox,bulkBoxes,cargoSummary,alarmCue,recovered,pay,hpFor,roster,addEnemy,reserve};
 });

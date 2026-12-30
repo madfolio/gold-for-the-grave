@@ -23,6 +23,8 @@ An original, standalone tabletop adventure for 3–6 level-4 characters. The par
 ### Dungeon Master — contains spoilers
 
 - [Live DM control panel](dm/index.html)
+- [Play-day plan](dm/playday.md) — read this before running
+- [Printable DM play pack](print/dm-play-pack.pdf) and [six character sheets](print/player-character-sheets.pdf)
 - [Complete adventure](dm/adventure.md)
 - [Encounter book](dm/encounters.md)
 - [Bestiary](dm/bestiary.md)
@@ -33,7 +35,7 @@ An original, standalone tabletop adventure for 3–6 level-4 characters. The par
 
 ## Run the interactive pages
 
-No build or account is required. From the repository directory run:
+No build or account is required. The printable packs work offline with a kitchen timer. To use the interactive pages, from the repository directory run:
 
 ```sh
 python3 -m http.server 8000
@@ -46,7 +48,7 @@ The default countdown begins only when the DM presses Start. A local-midnight op
 ## Test the timer and cargo logic
 
 ```sh
-node --test tests/raid-core.test.js
+node --test tests/*.test.js
 ```
 
 All original illustrations are stored in the repository for offline display. The player-facing pages deliberately omit the DM's full timeline and encounter details; the spoilers remain accessible to anyone with repository access.

@@ -6,13 +6,13 @@ The default composition scales to actual **active** player characters. These enc
 
 | Set piece | 3 heroes | 4 heroes | 5 heroes | 6 heroes | Purpose |
 |---|---|---|---|---|---|
-| Gate | 3 deckhands + 1 guard | 4 deckhands + 1 guard | 5 deckhands + 1 guard | 6 deckhands + 2 guards | Opening horde, clear exit |
+| Gate | 3 deckhands + 1 guard | 4 deckhands + 1 guard | 5 deckhands + 1 guard | 6 deckhands + 1 guard | Opening horde, clear exit |
 | Vault (convoy present) | 3 deckhands + Kirsa (27 HP) | 4 deckhands + Kirsa (35 HP) | 5 deckhands + Kirsa (35 HP) | 6 deckhands + Kirsa (44 HP) | Race for the driver/brake |
-| Bridge (full) | 2 deckhands + hauler (30 HP) | 3 deckhands + hauler (40 HP) | 4 deckhands + hauler (40 HP) | 4 deckhands + guard + hauler (48 HP) | Moving hazard, clear bypass |
-| Quay / ship | 2 deckhands + Vargan (55 HP) | 3 deckhands + Vargan (70 HP) | 4 deckhands + Vargan (70 HP) | 5 deckhands + guard + Vargan (85 HP) | Cargo extraction and final boss |
+| Bridge (full) | 2 deckhands + hauler (30 HP) | 3 deckhands + hauler (40 HP) | 4 deckhands + hauler (40 HP) | 4 deckhands + hauler (48 HP) | Moving hazard, clear bypass |
+| Quay / ship | 2 deckhands + Vargan (55 HP) | 3 deckhands + Vargan (70 HP) | 4 deckhands + Vargan (70 HP) | 5 deckhands + Vargan (85 HP) | Cargo extraction and final boss |
 | Rear guard (if late) | 1 deckhand | 2 deckhands | 2 deckhands | 3 deckhands | Delaying action, not new boss |
 
-The carriage driver counts as an ordinary deckhand in the Vault/Bridge total; don't add an extra enemy. At most one reserve wave per scene, and two across the entire mission. See the timing rules. In a 90-minute game, remove one deckhand from each full 4–6 PC encounter and use the lower boss HP band where appropriate. If the group is highly experienced, replace a regular deckhand with a rigger or harpooner rather than increasing the count. If the game bogs down, shorten rear guard fights or let minions retreat.
+The carriage driver counts as an ordinary deckhand in the Vault/Bridge total; don't add an extra enemy. At most one reserve wave per scene, and two across the entire mission. See the timing rules. In a 90-minute game, remove one deckhand from each full 4–6 PC encounter and use the lower boss HP band where appropriate. For six players, keep the standard roster to one larger foe plus the minion group so the extra player turns do not also create extra elite turns. If the group is highly experienced, replace a regular deckhand with a rigger or harpooner rather than increasing the count. If the game bogs down, shorten rear guard fights or let minions retreat.
 
 ### Between scenes
 
@@ -27,7 +27,7 @@ If they stop for a breather, update the convoy as the alarms pass. Ask whether f
 **Start positions**
 - PCs on and beside the landing ramp (south edge).
 - 1–2 deckhands on the ramp's edge; remaining deckhands grouped near the gate. 
-- Guard directly inside the arch. If six PCs, second guard on the service stair.
+- Guard directly inside the arch.
 - Levers and debris are obvious, no Perception check.
 
 **Run the fight**
