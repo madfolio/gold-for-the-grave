@@ -2,7 +2,7 @@
 
 ## The clock is the driver of the adventure
 
-Start at **120 real minutes** when the first PC reaches Saltbreak Gate. Finish the briefing, character selection and rules explanation first.
+Start at **120 real minutes** when the first PC reaches Saltbreak Gate. Finish the briefing, character selection and rules explanation first. The fleet has breached the harbour; Vargan is evacuating his last war chest, much of it stolen winter grain money. On this particular night the falling tide will make the harbour bar too shallow shortly after midnight. Flint orders the Red Kite to depart by the Year-Turn Bell to clear it before that happens. The coalition escort is withdrawing to deeper water; waiting for another tide is not an option. Players do not need to calculate tides or solve anything.
 
 | Mode | Start | Alarm I | Alarm II | Alarm III | Alarm IV | Alarm V | Midnight |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -26,9 +26,9 @@ This is what the defenders do **if unimpeded**. Do not teleport gold, move a car
 | 100 | Convoy departs | “A horn sounds from above. Iron wheels begin to hammer the cobbles. The gold is on the move.” | Carriage pulls away from the vault. |
 | 80 | Chain Bridge | “The city bells answer each other. The carriage reaches the bridge. You must keep moving.” | Carriage reaches Chain Bridge. |
 | 60 | King's Quay | “The harbour captain raises a black lantern. Dock crews gather at the gangplank.” | Carriage reaches the quay. |
-| 40 | All hands aboard | “A shout from the harbour: Load the king's gold! The tide is turning.” | Chests still in an unimpeded carriage are loaded onto the Widow's Crown. |
+| 40 | All hands aboard | “A shout from the harbour: Load the king’s gold! The tide is falling.” | Chests still in an unimpeded carriage are loaded onto the Widow's Crown. |
 | 20 | Casting off | “The black ship's sails begin to rise. The last boats are leaving the quay.” | Widow's Crown slips its berth unless stopped. It remains in the inner channel until midnight. |
-| 0 | Year-Turn | “The bell strikes twelve. Your ship is sailing now. The old year is gone.” | End the mission. Count chests aboard the Red Kite; resolve anyone left behind. |
+| 0 | Year-Turn | “The bell strikes twelve. The water is falling over the harbour bar. The Red Kite is sailing now.” | End the mission. Count chests aboard the Red Kite; resolve anyone left behind. |
 
 ### How to apply alarms at the table
 

@@ -4,7 +4,7 @@
 
 [Play Gold for the Grave online](https://madfolio.github.io/gold-for-the-grave/) · [All D&D adventures](https://madfolio.github.io/dnd/)
 
-An original, standalone tabletop adventure for 3–6 level-4 characters. The party is a strike crew from an invading fleet, ordered to seize six strongboxes of stolen gold before the pirate king escapes with his treasury. No connection to any other adventure is required.
+An original, standalone tabletop adventure for 3–6 level-4 characters. The party is a strike crew from an invading coalition fleet, ordered to seize the pirate king’s last war chest: six strongboxes of stolen gold, much of it taken from the free ports’ winter grain fund. If the king escapes with it, he can pay living shipbuilders and allies to rebuild his fleet in exile. The coalition needs the gold back, and the Red Kite must depart by the midnight tide deadline. No connection to any other adventure is required.
 
 - **Style:** Linear fantasy action, zombie hordes, carriage chase, ship boarding, a final boss and a timed extraction.
 - **Setting:** A fictional pre-industrial island kingdom, on the last night of the year. Swords, bows, ships and sorcery; no modern technology.

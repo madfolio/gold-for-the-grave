@@ -11,9 +11,9 @@
     {title:"The carriage departs",short:"Convoy leaves",cue:"A horn sounds from above. Iron wheels hammer the cobbles. The gold is on the move.",effect:"If still at the vault and unimpeded, the carriage moves onto Crown Road."},
     {title:"Chain Bridge",short:"At the bridge",cue:"The city bells answer each other. The carriage is reaching the bridge. You must keep moving.",effect:"If unimpeded on the road, the carriage reaches the bridge. Optional one small pressure wave."},
     {title:"King's Quay",short:"At the quay",cue:"The harbour captain raises a black lantern. Dock crews gather at the gangplank.",effect:"If moving, the carriage reaches King's Quay."},
-    {title:"Load the flagship",short:"Loading",cue:"A shout from the harbour: Load the king's gold! The tide is turning.",effect:"If the carriage is at the quay and the enemy loading crew is unimpeded, remaining enemy cargo transfers aboard the Widow's Crown. Optional one small wave."},
+    {title:"Load the flagship",short:"Loading",cue:"A shout from the harbour: Load the king's gold! The tide is falling.",effect:"If the carriage is at the quay and the enemy loading crew is unimpeded, remaining enemy cargo transfers aboard the Widow's Crown. Optional one small wave."},
     {title:"Cast off",short:"Enemy ship casts off",cue:"The black ship's sails rise. The last boats are leaving the quay.",effect:"If the enemy ship is still moored and unimpeded, it casts off into the inner channel. Skiff chase is now available."},
-    {title:"The Year-Turn Bell",short:"Midnight",cue:"The bell strikes twelve. Your ship is sailing now. The old year is gone.",effect:"End the raid. Count only chests secured aboard the Red Kite. Resolve stranded heroes."}
+    {title:"The Year-Turn Bell",short:"Midnight",cue:"The bell strikes twelve. The water is falling over the harbour bar. The Red Kite is sailing now.",effect:"End the raid. Count only chests secured aboard the Red Kite. Resolve stranded heroes."}
   ];
   const LOCATIONS=[
     ["carriage","Carriage"],

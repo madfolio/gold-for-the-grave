@@ -2,7 +2,7 @@
 
 **Objective:** 6 × 500 gp chests onto the Red Kite before midnight. No puzzles. The party is assaulting the undead pirate kingdom, not investigating it.
 
-**Opening:** "Gate. Vault. Bridge. Quay. Get the gold. Come back to the Red Kite by midnight." Begin the timer after character selection and briefing.
+**Opening:** “The dead don’t eat, but their ships still rot. This is Vargan’s last war chest, mostly stolen grain money. If he escapes, he can buy ships and allies. Tonight the coalition has breached the harbour. The falling tide means we must sail by midnight. Gate. Vault. Bridge. Quay. Get the gold aboard the Red Kite.” Begin the timer after character selection and briefing.
 
 | Standard clock | World event if unimpeded |
 |---:|---|
@@ -31,6 +31,6 @@ If party has taken the carriage, gold, or ship, the clock does **not** undo it. 
 **Combat:** enemy fixed damage. Optional melee cleave carries over excess damage to a second adjacent deckhand if attack meets AC. One reserve per scene, maximum two in mission, only Alarms II & IV, not on top of boss pulse. Keep the clock running and say where the gold is.
 
 **Tracker:** I [ ] II [ ] III [ ] IV [ ] V [ ] VI [ ] — mark each only once it is aboard Red Kite. 
-**Pay:** 30 gp per chest recovered to each surviving raider; +100 if all six. Early victory counts.
+**Pay:** 30 gp per chest recovered to each surviving raider; +100 if all six, paid separately by the charter. Recovering gold refills the grain fund and denies Vargan his rebuilding reserve. Early victory counts.
 
 **Last call:** “You have [count] chests aboard, [time] left and the other gold is at [location]. What do you do?” The clock is public; no hidden exit condition. Stranded PCs have escape/capture/rescue options, not automatic death.

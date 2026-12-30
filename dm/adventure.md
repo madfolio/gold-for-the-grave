@@ -2,7 +2,7 @@
 
 ## At a glance
 
-**Tonight:** New Year's Eve in a remote northern sea. The undead pirate kingdom of Skallhaven is under a fleet assault. The PCs are a chartered strike crew tasked with reaching the pirate treasury before the gold is spirited out of the city.
+**Tonight:** New Year's Eve in a remote northern sea. The undead pirate kingdom of Skallhaven is under a coalition fleet assault. The PCs are a chartered strike crew tasked with recovering the last war chest, including the stolen winter grain fund, before Vargan can escape and rebuild his fleet.
 
 **Setup:** 3–6 level-4 heroes; 4–5 is the baseline. 120 real minutes after the introduction. Six numbered strongboxes, each 500 gp. The gold is the only required objective. Use the supplied characters or standard equivalent characters.
 
@@ -19,11 +19,23 @@ The route is linear. There can be different tactical approaches within a scene, 
 
 ## What the DM knows
 
-Skallhaven was a coastal fortress of pirates before becoming a kingdom. Its first ruler, Vargan Salt-Crowned, commanded a ruthless seafaring alliance. When he was dying, he swore his captains to keep taking prizes for as long as the sea had tides. The oath made the captains and many of their crews into salt-bound undead. Generations of stolen coin are stored in the fortress.
+Skallhaven was a coastal fortress of pirates before becoming a kingdom. Its first ruler, Vargan Salt-Crowned, commanded a ruthless seafaring alliance. When he was dying, he swore his captains to keep taking prizes for as long as the sea had tides. The oath made the captains and many of their crews into salt-bound undead. Piracy has kept his kingdom rich, but an undead sailor cannot conjure a new ship. Vargan depends on living shipwrights, timber merchants, ironworkers, smugglers and hired captains. They deal with him for hard coin, not out of loyalty.
 
-The free ports finally organised a coalition. Their fleet has breached the outer harbour on the final night of the year and is fighting elsewhere, drawing the bulk of the dead. The PC ship, the **Red Kite**, is tasked with a small landing and extraction. The raid does not capture the entire fortress or dictate the large battle's outcome; it captures a critical shipment, depriving the pirate fleet of its reserve. The city is a fantasy pirate stronghold. The undead defenders are hostile. Any living captives, conscripted dockers, and ordinary animals are not targets.
+### Why the gold matters
 
-Vargan intends to send the gold ahead to finance refuge and another season of piracy. The treasury's evacuation carriage follows the old trade road down to the harbour. The king waits at his black ship, the **Widow's Crown**, while his quartermaster organises loading. On the last tide before the Year-Turn Bell, the ship can escape the blockade. The Red Kite must also sail by midnight to avoid becoming stranded beyond the sea gate.
+This autumn, the free ports pooled gold to purchase winter grain from across the sea. Vargan raided the consignment before it reached the grain merchants. The ports lost the means to pay for food, and the resulting shortage gave their quarrelling rulers a reason to join forces. Their winter stores are running low. The recovered money will refill the grain fund; any remaining legitimate claims will be settled by the ports. The charter bounty is already funded separately, so the raiders are not taking their wages out of the recovered relief money.
+
+The six numbered chests (3,000 gp in total) are Vargan’s last liquid war reserve, not the whole wealth of a centuries-old kingdom. Much of the older plunder has financed ships, supplies and the fortress. Capturing the city alone will not prevent the dead fleet returning. With the remaining gold, Vargan can pay a network of living merchants to refit surviving ships, repair a refuge harbour and secure the support of a rival pirate captain in the coming year. Without his reserve, those suppliers will not extend credit to a defeated king. Losing some of the gold forces him to rebuild on a smaller scale; losing all six means he cannot fund the planned revival.
+
+### Why tonight; why midnight
+
+After months of negotiation and preparations, the theft of the grain fund brought the coalition together. On the final night of the year the fleet has broken into the outer harbour and is fighting elsewhere, drawing the bulk of the dead. The breach has made Vargan realise he may lose the capital. He has ordered the emergency evacuation of his last ready gold before land fighting reaches the vault. This is the first moment the treasury is exposed and the coalition can get to it. The PC ship, the **Red Kite**, is tasked with recovering that reserve rather than winning the main battle.
+
+Vargan has arranged refuge with a distant harbour master and plans to negotiate paid support from living suppliers and another pirate captain at the start of the new year. The treasury’s carriage follows the old trade road down to the harbour. The king waits at his black ship, the **Widow’s Crown**, while his quartermaster organises loading.
+
+On this particular New Year’s Eve the tide is falling, and shortly after midnight the shallow harbour bar will no longer have enough water for loaded seagoing ships. Captain Flint’s sailing orders set midnight as the last departure from the wharf, leaving a margin to clear the bar. The escort squadron will pull back into deeper water; the next usable tide is too late to catch Vargan and leaves the raiders isolated. The king has the same pressure to depart. The Year-Turn Bell is a reliable public time signal, not a supernatural trigger. Midnight is a hard game deadline, not a seamanship puzzle. If the players secure the gold early, the Red Kite can leave early.
+
+The city is a fantasy pirate stronghold. The undead defenders are hostile. Any living captives, conscripted dockers, and ordinary animals are not targets.
 
 The gold is real; it is not secretly a curse, an illusion or a key to a puzzle. The undead king's oath explains his nature but **does not need to be solved**. The players may simply beat him in combat or seize the gold without him. A dead king is a bonus, not the main mission.
 
@@ -47,9 +59,13 @@ Each player turn: move up to speed, take an action, optionally one listed bonus 
 >
 > A dead kingdom has ruled this coast. Tonight the free ports have come to end it.
 >
-> Your ship's captain unfolds a wet map across a barrel. “Six chests. Five hundred crowns of gold in each. Vargan's men have loaded them into a carriage at the Crown Vault. They will take the Chain Bridge and the King's Quay, then load the Widow's Crown. Get that gold aboard the Red Kite. At midnight we sail, with or without you.”
+> Your captain, Matthias Flint, unfolds a wet map across a barrel. “The dead don’t eat. They don’t drink. They don’t draw wages. But their ships still rot, and timber merchants don’t accept promises from corpses.
 >
-> He stabs the map with a dagger. “Gate. Vault. Bridge. Quay. You need no secret sign, no dead man's permission. Take the road, take the gold, get out.”
+> “That carriage carries Vargan’s last war chest. Much of it was stolen from our winter grain fund — money meant to buy bread for our people. Our fleet may take his city tonight. But if he escapes with that gold, he’ll pay living shipwrights and allies to rebuild. We’ll be fighting this same bloody war again next year.
+>
+> “Six chests. Five hundred gold pieces each. Crown Vault, Chain Bridge, King’s Quay; then the Widow’s Crown. Our ship is the Red Kite. The tide’s falling and the bar will be too shallow after midnight. At the Year-Turn Bell we sail, with or without you.”
+>
+> He stabs the map with a dagger. “Gate. Vault. Bridge. Quay. You need no secret sign, no dead man’s permission. Let the others take the kingdom. We’re taking the gold.”
 >
 > The landing ramp hits stone. Beyond the gate, something in a coat of rotten sailcloth turns its head towards you.
 >
@@ -93,7 +109,7 @@ Actions your players may try:
 
 **If the carriage leaves during the fight:** Finish the active PC's action and announce it moving through the open gate. Players who are physically on it move with it; others can chase down the road. They are not required to defeat the quartermaster before following. If one character clings to the rear, they can use a free interaction to hang on and attempt the brake on their next turn.
 
-**The clerk:** A non-combatant can be freed with one action. Doing so supplies a clear shortcut via a stepped market alley. No riddle or persuasion check. The clerk makes no promises about surviving the wider battle. Their directions genuinely help, but the gold is the party's main objective.
+**The clerk:** A non-combatant can be freed with one action. Doing so supplies a clear shortcut via a stepped market alley. No riddle or persuasion check. If anyone missed the briefing, the clerk identifies the chests aloud even if not yet freed: “That’s the stolen grain money. He’s paying for new ships with it. Don’t let it reach the quay!” The clerk makes no promises about surviving the wider battle. Their directions genuinely help, but the gold is the party’s main objective.
 
 ## Scene 3 — Chain Bridge
 
@@ -113,7 +129,7 @@ The bridge is a set piece, not a mandatory bottleneck. A side stair climbs to a 
 
 **Goal:** Recover any chests still under enemy control, then get them to the Red Kite. About 25–35 real minutes. Reveal the quay or ship artwork.
 
-> The quays are alive with dead men working by lantern-light. A wooden crane swings out over the water. Beneath the black sail of the Widow's Crown, a figure wearing a crown crusted with salt raises a curved blade. “The gold belongs to my kingdom. And my kingdom shall outlive the sea.”
+> The quays are alive with dead men working by lantern-light. A wooden crane swings out over the water. Beneath the black sail of the Widow's Crown, a figure wearing a crown crusted with salt raises a curved blade. “Take my walls, if you can! With that gold I’ll have another fleet by spring. My kingdom shall outlive the sea.”
 
 The pirate king **Vargan Salt-Crowned** is proud, angry and intensely practical. He can be fought on the quay, the gangplank or his ship, according to where the players intercept him. He doesn't stop the raid to reveal a secret ritual or deliver an exposition scene. He announces himself and attacks or commands his sailors to carry the chests. He prefers driving PCs off the loading area and protecting his retreat.
 
@@ -147,13 +163,13 @@ Count each strongbox aboard, resolve escape and pay the crew. If the party fough
 
 | Extracted | Full escape | Someone left behind |
 |---|---|---|
-| 6 | The free ports reclaim the entire shipment. Hero's welcome; each survivor earns 280 gp from the charter. | Same recovery; the stranded character chooses capture, hidden skiff escape, or a follow-up rescue. |
-| 3–5 | Significant prize, 90–150 gp each. The fleet has a major victory but some treasure remains. | A meaningful partial victory. Offer the same stranded-character options. |
-| 1–2 | 30–60 gp each. The raid hurt the king without stopping his plans. | The ship has a small prize and the stranded character's fate remains a hook. |
-| 0 | Survival is its own success. Escape with knowledge of the current whereabouts of the missing gold. | End with a clear situation rather than automatic death: captivity, trying to slip out with other raiders, or survival among the dock ruins. |
+| 6 | The free ports recover 3,000 gp for the relief fund and legitimate claims. Vargan cannot fund his planned fleet revival. Hero’s welcome; each survivor earns 280 gp from the charter. | Same recovery; the stranded character chooses capture, hidden skiff escape, or a follow-up rescue. |
+| 3–5 | Significant relief for the grain fund. Vargan’s remaining reserve buys a much smaller recovery; 90–150 gp each. | A meaningful partial victory. Offer the same stranded-character options. |
+| 1–2 | Some grain can be bought and Vargan loses part of his reserve; 30–60 gp each. His rebuilding plan remains viable. | The ship has a small prize and the stranded character's fate remains a hook. |
+| 0 | Survival is its own success. If Vargan escapes with the reserve, the grain fund is still empty and his supporters can rebuild. Escape with knowledge of the remaining gold’s whereabouts. | End with a clear situation rather than automatic death: captivity, trying to slip out with other raiders, or survival among the dock ruins. |
 
 Vargan killed: captains feud over the crown; survivors of the pirate kingdom may be less organised.
-Vargan escaped: he has reason to remember the strike crew.
+Vargan escaped: his capacity to rebuild depends on what he actually retained, not on whether the city fell. If the players captured the gold but not the king, that is still a complete mission victory. He may seek another source of money.
 Early extraction: the players earned it; give the same reward and a toast to being ahead of midnight.
 
 ## Running the table when combat slows

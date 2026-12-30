@@ -20,13 +20,13 @@ If you want the adventure's climax to coincide with **actual midnight**, complet
 
 All six are available; nobody is required to play a particular class. With three players, a robust starting mix is Runa or Iona, Edric and Fen or Siv. With four, add another damage-dealer. With five or six, use any combination. In a smaller group, don't run the unused heroes as additional full combat turns: they stay with the extraction crew. Scale enemy groups by active PCs. The six-player roster has more ordinary zombies but no extra elite guard turns; this keeps the larger table moving.
 
-## Opening: 30 seconds, then go
+## Opening: tell them why, then go
 
-> The pirate kingdom has ruled the northern sea for a hundred years. Tonight the coalition fleet is inside its harbour. The dead king's treasure is leaving in a carriage.
+> The pirate kingdom has ruled the northern sea for a hundred years. This autumn its dead sailors stole the free ports’ winter grain money. Tonight the coalition has broken into Skallhaven’s harbour, and the king is evacuating his last war chest.
 >
-> Six chests. Five hundred gold pieces each. Follow the road to the vault, the bridge and then the quay. Take the gold, put it aboard the Red Kite, and escape before the bell strikes midnight.
+> “The dead don't eat, but their ships still rot,” says Captain Flint. “If Vargan escapes with that gold, he'll hire living shipwrights and allies and build another fleet. Recover it, and our people can buy bread this winter.”
 >
-> You don't need to kill everyone. You do need to keep moving.
+> “Six chests. Five hundred gold pieces each. Follow the road to the vault, the bridge and then the quay. Get the gold aboard the Red Kite. The tide is falling; we must leave by the midnight bell to clear the shallows. Let the others take the kingdom. We’re taking the gold.”
 
 Show the cover and the public goal. Ask who is first off the landing boat, reveal Saltbreak Gate, and start the clock.
 
@@ -67,7 +67,7 @@ A four- or six-hero group might spend considerably more than two hours resolving
 No essential direction is gated behind a roll. Give the players the next move explicitly if they stall. These are not solutions to puzzles; they are facts the heroes can see.
 
 - **Gate:** “The vault is uphill. The lever opens the arch; you can run past the last zombies.”
-- **Vault:** “Six numbered chests. The driver's brake is beside the seat. You can stop it, block the road, or chase it.”
+- **Vault:** “Six numbered chests. That’s the stolen grain money; without it he can’t rebuild his fleet. The driver’s brake is beside the seat. You can stop it, block the road, or chase it.”
 - **Bridge:** “The stairs bypass the big one, but a carriage cannot use them.”
 - **Quay:** “The black ship is the king's. The Red Kite is on the next pier. Carry the gold there, not just to the quay.”
 - **Cast-off:** “There is a skiff ready. Two successful checks and you can board the enemy ship.”
@@ -92,6 +92,6 @@ The DM should retain the authority to pause for a real-world issue, to choose wh
 
 ## Last bell and ending
 
-Before anyone packs away, count chests actually on the Red Kite. Award 30 gp per secured chest to each surviving raider, plus 100 each for all six (280 total per raider). An early escape is full or partial success just like an escape at midnight. A stranded hero is not automatically killed.
+Before anyone packs away, count chests actually on the Red Kite. Award 30 gp per secured chest to each surviving raider, plus 100 each for all six (280 total per raider). An early escape is full or partial success just like an escape at midnight. The charter pays the bounty from separate funds. For every recovered chest, describe the relief fund being replenished and Vargan’s ability to rebuild shrinking. A stranded hero is not automatically killed.
 
 If they flee before midnight, narrate their departure and the distant bell later. If they play until the actual New Year, finish the action, count down the last ten seconds, then give the epilogue and raise a toast.

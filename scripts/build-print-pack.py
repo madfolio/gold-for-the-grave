@@ -104,7 +104,7 @@ for t,event,cue in [
 ]:
     yl=named(c,t+'  '+event,cue,M,yl,L,9.7)
 yr=heading(c,'Read before starting',rx,yr,R)
-yr=para(c,'“The pirate kingdom has ruled the northern sea for a hundred years. Six chests are being evacuated. Follow the gate, vault, bridge and quay. Take the gold, get aboard the Red Kite, and escape before midnight. You do not need to kill everyone.”',rx,yr,R,size=10.3,leading=13.2)
+yr=para(c,'“The dead don’t eat, but their ships still rot. Vargan’s last war chest holds stolen winter grain money. If he escapes with it, he’ll buy ships and allies. Gate, vault, bridge, quay. Recover all six chests onto the Red Kite. The tide is falling: sail by midnight.”',rx,yr,R,size=10.3,leading=13.2)
 yr=heading(c,'Keep it moving',rx,yr,R)
 for h,d in [
     ('Gate to vault','Start with one horde and a visible exit.'),
@@ -125,7 +125,7 @@ for i,roman in enumerate(['I','II','III','IV','V','VI']):
 y-=52
 y=small(c,'Location notes: ______________________________________________________________________________',M,y,BODY)
 y=small(c,'Carriage: __________________   Enemy ship: __________________   Clock started: __________________',M,y,BODY)
-y=small(c,'Reward: 30 gp per recovered chest per survivor; +100 for all six (280 gp each). No automatic death for stranded PCs.',M,y,BODY)
+y=small(c,'Charter pay (separate funds): 30 gp per recovered chest per survivor; +100 for all six (280 gp each). Stranded PCs have options.',M,y,BODY)
 y-=7
 y=heading(c,'Party tracker',M,y)
 y=table(c,['Hero','HP (current / max)','Resources / notes'],[('[  ] __________________','_______ / _______','_______________________________') for _ in range(6)],M,y,[BODY*.36,BODY*.28,BODY*.36],size=8.5,lead=9.3,padding=8)

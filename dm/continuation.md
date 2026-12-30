@@ -4,13 +4,13 @@ The midnight adventure is complete in itself. These hooks are original follow-on
 
 ## If the raiders extract all six chests
 
-The free ports do not simply split the gold between the victors. The charter pays the adventurers, while the stolen treasury is recorded to repay merchants and support a blockade of surviving undead strongholds. A surviving pirate admiral hears of the raid and attempts to steal a new cargo.
+The free ports do not simply split the gold between the victors. The charter pays the adventurers separately; the recovered treasury refills the stolen grain fund and settles legitimate claims. With no ready gold, Vargan cannot purchase his planned fleet revival. A surviving pirate admiral tries to seize a convoy bringing the purchased grain home.
 
 **Second adventure: The Blackwater Convoy.** Protect a fleet of three merchant vessels on their return route before the tide turns. Every 20 minutes a new boarding threat or weather complication arrives. The party decides which vessel to reinforce. The final objective is to get the convoy to a safe anchorage with as little cargo lost as possible.
 
 ## If Vargan escapes with some or all of the gold
 
-His crippled flagship reaches an uncharted island refuge. Captives and scouts identify the likely landing beaches; the party is offered a second charter to recover the remaining labelled chests.
+If Vargan escaped with gold, his flagship reaches an island refuge. He can pay for whatever repairs and supply agreements the remaining capital will bear. Captives and scouts identify likely landing beaches; the party is offered a second charter to recover the remaining labelled chests before they are spent. If no gold escaped, use a different objective rather than inventing a second hidden treasury.
 
 **Second adventure: Isle of the Broken Crown.** A straightforward island landing, three beaches, a ruined watchtower, the underground ship store and a boss fight against the king or his successor. The next tide is the time limit for another evacuation.
 
