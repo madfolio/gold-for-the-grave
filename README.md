@@ -2,6 +2,8 @@
 
 **A midnight treasure raid against the undead pirate kingdom of Skallhaven.**
 
+[Play Gold for the Grave online](https://madfolio.github.io/gold-for-the-grave/) · [All D&D adventures](https://madfolio.github.io/dnd/)
+
 An original, standalone tabletop adventure for 3–6 level-4 characters. The party is a strike crew from an invading fleet, ordered to seize six strongboxes of stolen gold before the pirate king escapes with his treasury. No connection to any other adventure is required.
 
 - **Style:** Linear fantasy action, zombie hordes, carriage chase, ship boarding, a final boss and a timed extraction.
