@@ -9,8 +9,8 @@ If you want the adventure's climax to coincide with **actual midnight**, complet
 ## Five minutes before everyone sits down
 
 - Open the [DM dashboard](https://madfolio.github.io/gold-for-the-grave/dm/) in a normal browser and select the actual number of active heroes. No installation or scripts are required. Keep the player screen or a phone timer visible.
-- Open or print the character sheets, the [DM play pack](../print/dm-play-pack.pdf) and the [player character sheets](../print/player-character-sheets.pdf). No internet is needed once downloaded.
-- If using paper, write six boxes numbered I–VI; start them all in the carriage at the Crown Vault. Mark each off only when aboard the Red Kite.
+- Open the [player-safe geographic map](../assets/maps/skallhaven.jpg) or print the [landscape map](../print/skallhaven-map.pdf). Open or print the character sheets, the [DM play pack](../print/dm-play-pack.pdf) and the [player character sheets](../print/player-character-sheets.pdf). No internet is needed once downloaded.
+- If using paper, write six boxes numbered I–VI; start them all in the carriage at the Crown Vault. Mark each off when aboard the Red Kite or the captured flagship has sailed.
 - Put a d20, d6 and d8 within reach, plus other dice if available. The dashboard includes all standard dice; a phone dice roller works too. If using only ordinary six-sided dice, use a digital d20 for attack and save rolls and digital damage dice when needed.
 - Choose real or fictional midnight. Do not start ticking while people are choosing their characters.
 - Open the [DM scene gallery](https://madfolio.github.io/gold-for-the-grave/dm/imagery.html) in a separate tab; tap any illustration to show the full-size image. Download the [offline scene art PDF](../print/scene-art.pdf) if internet access is unreliable. Show the pictures one at a time as players advance; keep the later scenes and boss private.
@@ -26,9 +26,9 @@ All six are available; nobody is required to play a particular class. With three
 >
 > “The dead don't eat, but their ships still rot,” says Captain Flint. “If Vargan escapes with that gold, he'll hire living shipwrights and allies and build another fleet. Recover it, and our people can buy bread this winter.”
 >
-> “Six chests. Five hundred gold pieces each. Follow the road to the vault, the bridge and then the quay. Get the gold aboard the Red Kite. The tide is falling; we must leave by the midnight bell to clear the shallows. Let the others take the kingdom. We’re taking the gold.”
+> “Six chests. Five hundred gold pieces each. We landed at the disused fishing quay outside the western walls. Steal the carriage at the vault or chase it east. Bring it back here with the gold. If it gets loaded onto Vargan’s ship, take the gold back or sail that ship yourselves. Both ships must sail by midnight. Let the others take the kingdom. We’re taking the gold.”
 
-Show the cover and the public goal. Ask who is first off the landing boat, reveal Saltbreak Gate, and start the clock.
+Show the cover, the geographic map and the public goal. Ask who is first off the Red Kite at the fishing quay, start the clock, then reveal Saltbreak Gate.
 
 ## Running order and pacing guardrails
 
@@ -39,14 +39,14 @@ These are **DM pacing targets**, not compulsory checkpoints. The party can win e
 | 120–100 min | Gate assault and first battle | Let the gate lever or service stair give a clean way through. Enemies do not have to be slain to move on. |
 | 100–80 min | Treasury and pursuit | If the carriage has left, show wheel tracks, the visible route and clerk's direct warning. Skip the empty-vault fight rather than make everyone search. |
 | 80–60 min | Chain Bridge | Offer the main road and the obvious side stair. If they're chasing the cargo far ahead, use at most a small rear guard. |
-| 60–40 min | King's Quay or boarding | Tell them exactly where the six chests are and point to the friendly pier. Get to the actual cargo fight. |
-| 40–20 min | King, cargo and extraction | Begin carrying chests while others fight. Do not stack a reserve and the king's pulse if time or HP are tight. |
-| 20–10 min | Final rush | Announce how many are secured and where the rest are. If the ship cast off, prompt the skiff option immediately. |
-| 10–0 min | No new mandatory fight | Finish the existing fight, one last cargo run, or depart. At zero resolve the action already declared, count confirmed cargo and narrate the outcome. |
+| 60–40 min | King's Quay or boarding | Tell them exactly where the six chests are and point to the return road and the flagship. Get to the actual cargo fight. |
+| 40–20 min | Seize cargo and begin return | Reload the carriage or secure the flagship. Skip extra waves when time or HP are tight. |
+| 20–10 min | Return or rig the flagship | Run at most the remaining return obstacle; or tell the captured ship crew their three DC 12 tasks. If pursuing the departing ship, prompt the skiff option. |
+| 10–0 min | No new mandatory fight | Finish the existing fight, the last cargo transfer or sailing task, or depart. At zero resolve the action already declared, count confirmed cargo and narrate the outcome. |
 
 ### If they capture the carriage early
 
-Let the victory count. They can take all six chests straight to the Red Kite. If the party deliberately wants more combat once the gold is safely aboard and at least 25 minutes remain, offer the optional attack on Vargan's flagship using the unused final encounter, or rescue trapped prisoners. State the choices and time cost; do not force a final battle or steal the chests back.
+Let the victory count. They turn the loaded carriage around and return through the gate. Run only relevant return obstacles; if the gate was cleared, do not add a fresh fight. If the party deliberately wants more combat and has ample time, offer a rescue near the gate or a deliberate journey back to the flagship. State the choices and time cost; do not force a final battle or steal the chests back.
 
 ### If they completely clear every scene
 
@@ -69,8 +69,10 @@ No essential direction is gated behind a roll. Give the players the next move ex
 - **Gate:** “The vault is uphill. The lever opens the arch; you can run past the last zombies.”
 - **Vault:** “Six numbered chests. That’s the stolen grain money; without it he can’t rebuild his fleet. The driver’s brake is beside the seat. You can stop it, block the road, or chase it.”
 - **Bridge:** “The stairs bypass the big one, but a carriage cannot use them.”
-- **Quay:** “The black ship is the king's. The Red Kite is on the next pier. Carry the gold there, not just to the quay.”
+- **Quay:** “The black ship is the king’s. The Red Kite is at the fishing quay two miles west. Reload your stolen carriage or take the flagship and sail it.”
 - **Cast-off:** “There is a skiff ready. Two successful checks and you can board the enemy ship.”
+- **Captured flagship:** “Free the moorings, set the sails, take the helm. One DC 12 success for each; moorings are already done if underway.”
+- **Return:** “The bridge and the gate lie ahead. Keep your carriage moving.”
 - **Final ten minutes:** “You have [number] secured. [number] remain at [location]. [time] left. Do you make another run, fight, or leave?”
 
 ## Chat-assisted live DM
@@ -92,6 +94,6 @@ The DM should retain the authority to pause for a real-world issue, to choose wh
 
 ## Last bell and ending
 
-Before anyone packs away, count chests actually on the Red Kite. Award 30 gp per secured chest to each surviving raider, plus 100 each for all six (280 total per raider). An early escape is full or partial success just like an escape at midnight. The charter pays the bounty from separate funds. For every recovered chest, describe the relief fund being replenished and Vargan’s ability to rebuild shrinking. A stranded hero is not automatically killed.
+Before anyone packs away, count chests on the Red Kite or on the successfully sailed captured flagship. Award 30 gp per secured chest to each surviving raider, plus 100 each for all six (280 total per raider). An early escape is full or partial success just like an escape at midnight. The charter pays the bounty from separate funds. For every recovered chest, describe the relief fund being replenished and Vargan’s ability to rebuild shrinking. A stranded hero is not automatically killed.
 
 If they flee before midnight, narrate their departure and the distant bell later. If they play until the actual New Year, finish the action, count down the last ten seconds, then give the epilogue and raise a toast.

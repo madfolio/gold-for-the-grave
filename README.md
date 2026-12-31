@@ -4,13 +4,13 @@
 
 [Play Gold for the Grave online](https://madfolio.github.io/gold-for-the-grave/) · [All D&D adventures](https://madfolio.github.io/dnd/)
 
-An original, standalone tabletop adventure for 3–6 level-4 characters. The party is a strike crew from an invading coalition fleet, ordered to seize the pirate king’s last war chest: six strongboxes of stolen gold, much of it taken from the free ports’ winter grain fund. If the king escapes with it, he can pay living shipbuilders and allies to rebuild his fleet in exile. The coalition needs the gold back, and the Red Kite must depart by the midnight tide deadline. No connection to any other adventure is required.
+An original, standalone tabletop adventure for 3–6 level-4 characters. The party is a strike crew from an invading coalition fleet, ordered to seize the pirate king’s last war chest: six strongboxes of stolen gold, much of it taken from the free ports’ winter grain fund. If the king escapes with it, he can pay living shipbuilders and allies to rebuild his fleet in exile. The coalition needs the gold back. The Red Kite waits at a disused fishing quay outside the western city walls, two miles by road from the royal harbour. Steal the loaded carriage and bring it back; if the gold reaches the flagship, capture and sail the ship instead. Both ships must depart by the midnight tide deadline. No connection to any other adventure is required.
 
 - **Style:** Linear fantasy action, zombie hordes, carriage chase, ship boarding, a final boss and a timed extraction.
 - **Setting:** A fictional pre-industrial island kingdom, on the last night of the year. Swords, bows, ships and sorcery; no modern technology.
 - **Table time:** 10–15 minutes of briefing, 120 real minutes of active mission time by default, 10 minutes of resolution. Optional 90-minute hard mode or 150-minute relaxed mode.
 - **Rules:** D20 fantasy compatible with familiar fifth-edition conventions. Custom enemies and optional quick-play heroes are fully defined; use standard characters if preferred.
-- **Objective:** Secure six numbered chests (500 gold pieces each) aboard the raiders' ship, then escape before midnight. Recover as much as possible if full success is no longer achievable.
+- **Objective:** Steal the carriage carrying six strongboxes (500 gp each), return to the Red Kite via the city, and sail by midnight. If the gold is already aboard the Widow's Crown, recover it for the carriage or take command of the flagship and sail it by the same deadline.
 - **No puzzles:** Route, objective and deadline are explicit. The challenge is combat, speed, tactical decisions and moving the gold.
 
 ## Start playing
@@ -19,6 +19,7 @@ An original, standalone tabletop adventure for 3–6 level-4 characters. The par
 
 - [Player landing page](index.html)
 - [Player briefing](players/briefing.md)
+- [Player-safe geographic map](assets/maps/skallhaven.jpg) · [Printable map](print/skallhaven-map.pdf)
 - [Six quick-play character sheets](players/characters.html) ([text version](players/characters.md))
 - [Public countdown and revealed scene art](players/clock.html)
 

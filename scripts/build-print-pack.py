@@ -5,6 +5,7 @@ import json
 import subprocess
 from io import BytesIO
 from reportlab import rl_config
+rl_config.useA85 = 0  # Store binary streams directly to keep the PDFs compact.
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.colors import HexColor, Color, white
@@ -88,30 +89,30 @@ def finish(c,y,caption):
 c=canvas.Canvas(str(OUT/'dm-play-pack.pdf'),pagesize=A4,pageCompression=1)
 c.setTitle('Gold for the Grave - DM play pack')
 y=header(c,'Play-day control sheet','DM ONLY - SPOILERS',1,2)
-y=card(c,'Objective and timing','Recover six numbered chests (500 gp each) onto the Red Kite. Default 120 real minutes; begin after briefing. All alarms apply only if the convoy or ship is unimpeded. If using actual midnight, start near 22:00 local.',M,y,BODY)
+y=card(c,'Objective and timing','Steal the carriage carrying six chests (500 gp each). Return to the Red Kite at Fishing Quay, or capture and sail the Widow’s Crown. Both ships must sail by midnight. Default 120 real minutes; start after briefing. Alarms apply only if unimpeded.',M,y,BODY)
 gap=15;L=255;R=BODY-L-gap;rx=M+L+gap
 yl=y;yr=y
 yl=heading(c,'Clock and cues',M,yl,L)
 for t,event,cue in [
-    ('2:00','Land and breach the gate','The vault is uphill. The lever opens the arch.'),
+    ('2:00','Fishing Quay to gate','The vault is uphill. The lever opens the arch.'),
     ('1:40','Carriage departs','If still here, stop the brake; otherwise chase.'),
     ('1:20','At Chain Bridge','Direct road or obvious side stair. Optional reserve.'),
-    ('1:00','At King’s Quay','Point out gold and the Red Kite’s pier.'),
+    ('1:00','At King’s Quay','Point out cargo, return road and flagship.'),
     ('0:40','Load enemy ship','Only enemy-held cargo moves. Optional reserve.'),
     ('0:20','Enemy ship casts off','Skiff chase: two total DC12 successes.'),
     ('0:10','Final run','Announce secured count and remaining cargo.'),
-    ('0:00','Midnight','Resolve declared action only; count secured chests.'),
+    ('0:00','Midnight','Both ships sail; resolve declared action only.'),
 ]:
     yl=named(c,t+'  '+event,cue,M,yl,L,9.7)
 yr=heading(c,'Read before starting',rx,yr,R)
-yr=para(c,'“The dead don’t eat, but their ships still rot. Vargan’s last war chest holds stolen winter grain money. If he escapes with it, he’ll buy ships and allies. Gate, vault, bridge, quay. Recover all six chests onto the Red Kite. The tide is falling: sail by midnight.”',rx,yr,R,size=10.3,leading=13.2)
+yr=para(c,'“The dead don’t eat, but their ships still rot. Vargan stole our winter grain fund to buy ships and allies. Steal his carriage; return to Fishing Quay, two miles west, or capture and sail his ship. Both ships must leave by midnight.”',rx,yr,R,size=10.3,leading=13.2)
 yr=heading(c,'Keep it moving',rx,yr,R)
 for h,d in [
     ('Gate to vault','Start with one horde and a visible exit.'),
     ('Late at vault','Show tracks and the route; skip an empty-vault fight.'),
     ('Late on bridge','Offer the stairs or one small rear guard.'),
     ('Late at quay','Get directly to cargo and the final roster.'),
-    ('Early capture','Let them leave early; optional king hunt only if they choose.'),
+    ('Early capture','Return by road. Up to two obstacles: bridge (if crossed), gate. No fresh fight if cleared.'),
     ('As time runs out','No fresh mandatory fights. Two shared healing draughts at start.'),
 ]:
     yr=named(c,h,d,rx,yr,R,9.55)
@@ -123,7 +124,7 @@ for i,roman in enumerate(['I','II','III','IV','V','VI']):
     c.setFont('Bold',11);c.setFillColor(INK);c.drawString(x+8,y-15,roman+'  500')
     c.setFont('Body',8);c.setFillColor(MUTED);c.drawString(x+8,y-30,'Aboard  [   ]')
 y-=52
-y=small(c,'Location notes: ______________________________________________________________________________',M,y,BODY)
+y=small(c,'Location notes (either sailed ship): ______________________________________________________________________________',M,y,BODY)
 y=small(c,'Carriage: __________________   Enemy ship: __________________   Clock started: __________________',M,y,BODY)
 y=small(c,'Charter pay (separate funds): 30 gp per recovered chest per survivor; +100 for all six (280 gp each). Stranded PCs have options.',M,y,BODY)
 y-=7
@@ -160,10 +161,11 @@ for title,detail in [
     yl=named(c,title,detail,M,yl,L,9.15)
 yr=heading(c,'Move the gold',rx,yc,R)
 for title,detail in [
- ('Chest','1 free interaction, one hand. 2 chests = both hands, -10 ft movement.'),
- ('Carriage','All six chests. Brake DC12 action or two PCs cooperating automatically. Defeat driver or block road.'),
- ('Quay','Handcart carries 3. Crew receives chests automatically at Red Kite gangplank.'),
- ('Board','Gangplank or crane; once underway, skiff needs 2 total DC12 successes.'),
+ ('Chest','75 lb, both hands, -10 ft. Two share one chest with one hand each.'),
+ ('Carriage','Holds six. Brake DC12 action or two PCs automatically; stop driver or block road.'),
+ ('Quay','Handcart holds 3 for transfers. Return carriage to Fishing Quay; crew loads it.'),
+ ('Board','Gangplank or crane; skiff chase: 2 DC12 successes.'),
+ ('Sail captured ship','DC12 each: moorings (Athletics/Dex; done if underway), sails (Athletics/Acrobatics), helm (Survival/water vehicles). Retry failures.'),
  ('Finish','Only secured boxes count. Last declared action at zero; no extra round.'),
 ]:
     yr=named(c,title,detail,rx,yr,R,9.15)
@@ -220,7 +222,7 @@ for page,h in enumerate(heroes,1):
     for n,d in h['features']:yr=named(c,n,d,x2,yr,rcol,10.1)
     y=min(yl,yr)-5
     y=heading(c,'Quick-play rules',M,y)
-    y=small(c,'Roll d20 + modifier vs AC or DC; then damage. Natural 20 doubles dice, natural 1 misses. Move + action + listed bonus action + one free interaction. Advantage: higher of two d20s; disadvantage: lower. One reaction per round. One chest occupies a hand; two use both hands and slow you by 10 ft. At 0 HP roll death saves (10+ success, three successes stabilise, three failures die; natural 1 = two failures, natural 20 = 1 HP).',M,y,BODY,9.25)
+    y=small(c,'Roll d20 + modifier vs AC or DC; then damage. Natural 20 doubles dice, natural 1 misses. Move + action + listed bonus action + one free interaction. Advantage: higher of two d20s; disadvantage: lower. One reaction per round. A chest takes both hands and slows you by 10 ft; two heroes share it at normal speed, one hand each. At 0 HP roll death saves (10+ success, three successes stabilise, three failures die; natural 1 = two failures, natural 20 = 1 HP).',M,y,BODY,9.25)
     finish(c,y,h['name'])
 c.save()
 print('Wrote',OUT/'dm-play-pack.pdf','and',OUT/'player-character-sheets.pdf')
@@ -230,6 +232,7 @@ print('Wrote',OUT/'dm-play-pack.pdf','and',OUT/'player-character-sheets.pdf')
 from reportlab.lib.pagesizes import landscape
 sw, sh = landscape(A4)
 scenes = [
+    ('Geographic chart','assets/maps/skallhaven.jpg'),
     ('Skallhaven','assets/cover.webp'),
     ('Saltbreak Gate','assets/scenes/gate.webp'),
     ('Crown Vault','assets/scenes/vault.webp'),
@@ -243,10 +246,13 @@ art.setTitle('Gold for the Grave - Scene art')
 for title,path in scenes:
     # Never crop or obscure the illustration; scale to the available landscape page.
     img=Image.open(ROOT/path).convert('RGB')
-    img.thumbnail((1200,850),Image.Resampling.LANCZOS)
-    buf=BytesIO()
-    img.save(buf,format='JPEG',quality=75,optimize=True)
-    buf.seek(0)
+    if path.endswith('skallhaven.jpg'):
+        buf=str(ROOT/path)
+    else:
+        img.thumbnail((1200,850),Image.Resampling.LANCZOS)
+        buf=BytesIO()
+        img.save(buf,format='JPEG',quality=75,optimize=True)
+        buf.seek(0)
     art.setFillColor(HexColor('#101b24'));art.rect(0,0,sw,sh,stroke=0,fill=1)
     art.setFillColor(HexColor('#f4eddb'));art.setFont('Title',22)
     art.drawString(24,sh-36,title)
@@ -259,3 +265,15 @@ for title,path in scenes:
     art.showPage()
 art.save()
 print('Wrote',OUT/'scene-art.pdf')
+
+# Player-safe map, one landscape A4 page. Preserve the artwork's composition.
+map_path=ROOT/'assets/maps/skallhaven.jpg'
+map_pdf=canvas.Canvas(str(OUT/'skallhaven-map.pdf'),pagesize=landscape(A4),pageCompression=1)
+map_pdf.setTitle('Skallhaven — The Midnight Raid — geographic chart')
+with Image.open(map_path) as im:
+    scale=min((sw-24)/im.width,(sh-24)/im.height)
+    mw,mh=im.width*scale,im.height*scale
+map_pdf.drawImage(str(map_path),(sw-mw)/2,(sh-mh)/2,width=mw,height=mh)
+map_pdf.showPage()
+map_pdf.save()
+print('Wrote',OUT/'skallhaven-map.pdf')

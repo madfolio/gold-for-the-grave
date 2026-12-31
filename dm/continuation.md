@@ -26,8 +26,8 @@ The player chooses whether their PC is hiding behind the assault lines, escaped 
 
 - **Hard Midnight (90 min):** Captain Flint has a short window before the tide. Use fewer minions but a tighter deadline. Keep the corpse reserve limit.
 - **Golden Gale (150 min):** Stormy conditions, coherent movement and time pressure, but longer real time for slower tables. Keep original combat balance; optionally substitute a rigger at the crane.
-- **Carriage First:** Allow the party to begin immediately outside the vault, then make the return to the extraction wharf the main adventure. Use a 60 min clock only after briefing; all milestones scale proportionally.
-- **Ship First:** A captured informant says the carriage was moved early. Begin at King's Quay, with all gold aboard the Widow's Crown and two ship crews converging. Use a 60–90 min deadline; no repeated gate or bridge fights.
+- **Carriage First:** Allow the party to begin immediately outside the vault, then make the return to the disused fishing quay the main adventure. Use a 60 min clock only after briefing; all milestones scale proportionally.
+- **Ship First:** A captured informant says the carriage was moved early. Begin at King's Quay, with all gold aboard the Widow's Crown and two ship crews converging; the captured ship must be sailed before midnight. Use a 60–90 min deadline; no repeated gate or bridge fights.
 - **New Year celebration:** Set the timer to real midnight when practical. Let every player propose their hero's first resolution of the new year after the ending. One brief toast, no required roleplay.
 
 Where a variant starts with an already-moved object, set the tracker manually before starting the clock. The event system always respects that state.

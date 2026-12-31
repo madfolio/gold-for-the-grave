@@ -2,27 +2,24 @@
 
 These simplified, original maps are for tabletop use or theatre of the mind. They are not maps of a real city. The direction of travel and encounters matter more than exact geometry. Grid cells are approximately 5 ft, except the overview.
 
-## Player route sketch (safe to show before play)
+## Geographic chart — safe to show players
+
+[![Skallhaven — the Midnight Raid](../assets/maps/skallhaven.jpg)](../assets/maps/skallhaven.jpg)
+
+[Open full-size map](../assets/maps/skallhaven.jpg) · [Printable landscape map](../print/skallhaven-map.pdf)
+
+The disused Fishing Quay is outside the western city walls. The royal harbour is two miles away by road to the east, separated by sheer coastal cliffs. The glowing road on the chart is the carriage route; the Market Steps are a pedestrian shortcut only. This is an illustrated geographic chart, not a grid or a scale drawing.
 
 ```text
-                           CROWN VAULT
-                        (six-chest carriage)
-                              |
-                          Crown Road
-                              |
-                         CHAIN BRIDGE ---- market steps (people only)
-                              |
-                          King's Quay ------- WIDOW'S CROWN
-                              |                  (enemy ship)
-                         friendly pier
-                              |
-                         RED KITE
-                        (extraction)
-                              ^
-                landing ---- SALTBREAK GATE
+WEST                                                       EAST
+RED KITE                                                   WIDOW'S CROWN
+Fishing Quay → Saltbreak Gate → Crown Vault → Chain Bridge → King's Quay
+    ↑───────────────── stolen carriage returns by road ──────────┘
+                                                       Market Steps (foot only)
+    ────────── SHEER SEA CLIFFS / NO COASTAL PATH ──────────
 ```
 
-The landing gate also connects uphill directly to the Crown Vault. A downhill return ramp connects the bridge/upper road toward the extraction wharf. The two routes are ordinary streets, not secret passages. The friendly ship lies at a different pier from Vargan's ship.
+If the party captures the carriage early, they can turn it around immediately. If it has reached King's Quay, they must take the gold back by carriage or capture and sail the flagship. Both ships must leave by midnight.
 
 ## Common legend
 
@@ -41,7 +38,7 @@ The landing gate also connects uphill directly to the Crown Vault. A downhill re
 - `L` lever/ladder
 - `S` stairs/alternate route
 - `g` gold location when present
-- `R` Red Kite receiving area
+- `r` skiff at King’s Quay
 - `M` mast 
 - `c` crane
 - `=` gangplank or narrow passage
@@ -62,7 +59,7 @@ Place foes by the current roster. Enemy symbols represent **zones**, not exact q
   8   ~ ~ ~ ~ P P ~ ~ ~ ~ ~ ~
 ```
 
-PCs start at E8/F8 or adjacent ramp cells; H2 guard, other deckhands around D2/E5/H5. Exit E1/F1 toward the vault. Service stair I1–I2 reaches the inner gate. Lever J3 opens the central arch. Water is shallow at the lower edge.
+PCs start at E8/F8 on the road from Fishing Quay; H2 guard, other deckhands around D2/E5/H5. Exit E1/F1 toward the vault. Service stair I1–I2 reaches the inner gate. Lever J3 opens the central arch. Water at the lower edge is a tidal ditch, not a landing quay.
 
 ## B — Crown Vault yard, 14 × 9
 
@@ -106,14 +103,14 @@ Travel west to east. The market stair bypass S2 at A2/B2 leads along a slightly 
   4   # . . . . . C C . . . g . . . #
   5   # . B . . . . . . . . d . . . #
   6   . . . . . . . . . . . . = = . .
-  7   = ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ = = ~ ~
-  8   R R = . . . . . . ~ ~ ~ = = ~ ~
-  9   R R ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
- 10   R R ~ ~ ~ ~ ~ ~ ~ . . . . . . .
+  7   ~ ~ = ~ ~ ~ ~ ~ ~ ~ ~ ~ = = ~ ~
+  8   ~ r r ~ ~ ~ ~ ~ ~ ~ ~ ~ = = ~ ~
+  9   ~ r r ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
+ 10   ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
  11   ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
 ```
 
-The friendly pier runs along A8–I8 and is connected to the quay by a short catwalk at A6–A8 (the narrow catwalk is A7). Red Kite receiving zone A8/B10. Enemy gangplank M6/N8 toward the Widow's Crown, whose separate deck is shown in E (the ship is not drawn to scale on this map). Crane K3. Carriage G3/H4; use only if actually at quay. Gold location L4 only if on quay. The handcart is near F2. Exit toward friendly wharf (left) is always obvious.
+The skiff at B8–C9 is moored to a short slip at C7 for pursuit if the flagship casts off. Enemy gangplank M6/N8 leads to the Widow's Crown (deck shown in E). Crane K3. Carriage G3/H4; use only if actually at quay. Gold at L4 only if on quay. Handcart near F2. The north road entrance C1/D1 is also the return exit toward Chain Bridge. The Red Kite is two miles away, not on this battlefield.
 
 ## E — Widow's Crown deck, 12 × 6
 
@@ -132,4 +129,4 @@ Moored entry: A3/A4 gangplank. Pursuit by skiff: stern L2–L4 ladder. Main mast
 
 ## Theatre-of-the-mind alternative
 
-Split each battlefield into three clear zones: approach, contested centre, objective/exit. Movement between adjoining zones takes one normal move; a Dash gets to the next zone if clear. Place combatants in their zones and tell players who is engaged. A chest in another zone requires reaching it before picking it up. Keep the carriage and both ships visible on the map, even if an encounter has already changed.
+Split each battlefield into three clear zones: approach, contested centre, objective/exit. Movement between adjoining zones takes one normal move; a Dash gets to the next zone if clear. Place combatants in their zones and tell players who is engaged. A chest in another zone requires reaching it before picking it up. Keep the carriage and both distant ships visible on the geographic chart, even if an encounter has already changed.

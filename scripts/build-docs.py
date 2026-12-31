@@ -22,6 +22,11 @@ def render(md):
     while i<len(lines):
         line=lines[i]
         if not line.strip():i+=1;continue
+        match=re.fullmatch(r'\[!\[([^\]]+)\]\(([^)]+)\)\]\(([^)]+)\)',line)
+        if match:
+            alt,src,href=map(lambda v:html.escape(v,quote=True),match.groups())
+            out.append(f'<p><a href="{href}" target="_blank" rel="noopener"><img src="{src}" alt="{alt}" style="width:100%;height:auto" /></a></p>')
+            i+=1;continue
         if line.startswith('```'):
             i+=1;code=[]
             while i<len(lines) and not lines[i].startswith('```'):code.append(lines[i]);i+=1

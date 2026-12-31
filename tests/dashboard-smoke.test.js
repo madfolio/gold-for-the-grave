@@ -72,3 +72,11 @@ test("DM panel shows pending final alarm on zero without new pressure wave",()=>
  for(let i=0;i<6;i++)$("live-manual").click();
  assert.equal(h.state().ack.length,6);assert.equal($("live-alarm").hidden,true);
 });
+
+test("captured flagship cargo is only secured when the DM confirms sailing",()=>{
+ const h=harness(),$=h.$; $("start").click();
+ h.change("chest-1","defender-ship");h.change("ship","captured");
+ assert.equal($("recovered").textContent,0);assert.equal($("sail-flagship").disabled,false);
+ $("sail-flagship").click();assert.equal(h.state().ship,"escaped");assert.equal($("recovered").textContent,1);
+ assert.equal(h.state().boxes[0].location,"sailed-flagship");assert.equal($("sail-flagship").disabled,true);
+});

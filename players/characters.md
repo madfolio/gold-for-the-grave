@@ -8,7 +8,7 @@ Original level-4 quick-play homebrew characters. Use these consolidated abilitie
 - Roll d20 + modifier versus AC for attacks, versus DC for checks or saves. Long-range attacks (second number) have disadvantage. A ranged attack made while a hostile creature is within 5 ft. has disadvantage. A natural 20 on an attack doubles damage dice; a natural 1 misses.
 - Advantage: roll two d20s and take higher. Disadvantage: take lower. If both apply, roll one die.
 - At 0 HP you fall unconscious. At the start of each turn roll a d20 death save: 10+ success, 9 or less failure. Three successes stabilise, three failures die; natural 1 counts as two failures, natural 20 restores 1 HP. Healing restores consciousness. Use standard rules for damage while down.
-- A carried chest takes one hand; carrying two takes both hands and reduces speed by 10 ft. Drop one free (as your object interaction) or spend an action to hand it to an ally. Do not attack with a hand occupied by a chest. Stowing a shield is an action.
+- A carried chest takes both hands and reduces speed by 10 ft (minimum 10 ft). Two cooperating heroes can share one chest at normal speed, one hand each. Drop one free (as your object interaction) or spend an action to hand it to an ally. Do not attack with a hand occupied by a chest. Stowing a shield is an action.
 - One-use and per-mission features cannot be refreshed during the countdown. Per-scene abilities refresh when entering a genuinely new encounter, not when retreating and returning to the same one. A single optional five-real-minute breather spends one hit die + Con modifier to heal; no feature recovery.
 
 ## Runa Ashblade — Fighter · frontline

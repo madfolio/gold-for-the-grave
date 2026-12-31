@@ -7,13 +7,13 @@
   "use strict";
   const KEY="gold-for-the-grave.raid.v1";
   const PHASES=[
-    {title:"The landing",short:"Landing",cue:"The bells are being readied. Your captain points uphill. The treasury first, then the quay.",effect:"All six chests start in the carriage. The enemy flagship is moored."},
+    {title:"The landing",short:"Landing",cue:"The bells are being readied. Your captain points uphill from the fishing quay. Through the gate, steal the carriage.",effect:"All six chests start in the carriage. The enemy flagship is moored."},
     {title:"The carriage departs",short:"Convoy leaves",cue:"A horn sounds from above. Iron wheels hammer the cobbles. The gold is on the move.",effect:"If still at the vault and unimpeded, the carriage moves onto Crown Road."},
     {title:"Chain Bridge",short:"At the bridge",cue:"The city bells answer each other. The carriage is reaching the bridge. You must keep moving.",effect:"If unimpeded on the road, the carriage reaches the bridge. Optional one small pressure wave."},
     {title:"King's Quay",short:"At the quay",cue:"The harbour captain raises a black lantern. Dock crews gather at the gangplank.",effect:"If moving, the carriage reaches King's Quay."},
     {title:"Load the flagship",short:"Loading",cue:"A shout from the harbour: Load the king's gold! The tide is falling.",effect:"If the carriage is at the quay and the enemy loading crew is unimpeded, remaining enemy cargo transfers aboard the Widow's Crown. Optional one small wave."},
     {title:"Cast off",short:"Enemy ship casts off",cue:"The black ship's sails rise. The last boats are leaving the quay.",effect:"If the enemy ship is still moored and unimpeded, it casts off into the inner channel. Skiff chase is now available."},
-    {title:"The Year-Turn Bell",short:"Midnight",cue:"The bell strikes twelve. The water is falling over the harbour bar. The Red Kite is sailing now.",effect:"End the raid. Count only chests secured aboard the Red Kite. Resolve stranded heroes."}
+    {title:"The Year-Turn Bell",short:"Midnight",cue:"The bell strikes twelve. The water is falling over the harbour bar. Both ships must sail now.",effect:"End the raid. Count chests aboard Red Kite or the successfully sailed captured flagship. Resolve stranded heroes."}
   ];
   const LOCATIONS=[
     ["carriage","Carriage"],
@@ -21,22 +21,24 @@
     ["defender-ship","Widow's Crown"],
     ["party","Party custody"],
     ["red-kite","Red Kite — secured"],
+    ["sailed-flagship","Widow’s Crown — sailed / secured"],
     ["lost","Lost"]
   ];
   const CONVOY=[
-    ["vault","Waiting at Crown Vault"],["road","On Crown Road"],["bridge","At Chain Bridge"],["quay","At King's Quay"],["halted","Halted"],["captured","Captured by party"],["unloaded","Unloaded"]
+    ["vault","Waiting at Crown Vault"],["road","On Crown Road"],["bridge","At Chain Bridge"],["quay","At King's Quay"],["halted","Halted"],["captured","Captured by party"],["returning","Returning to Fishing Quay"],["fishing-quay","At Fishing Quay"],["unloaded","Unloaded"]
   ];
   const SHIPS=[
-    ["moored","Moored"],["boarded","Contested / boarded"],["underway","Underway in channel"],["captured","Captured"],["disabled","Disabled"]
+    ["moored","Moored"],["boarded","Contested / boarded"],["underway","Underway in channel"],["captured","Captured — not yet sailed"],["disabled","Disabled"],["escaped","Sailed under raider control"]
   ];
   const SCENES={
     cover:{title:"Skallhaven",image:"assets/cover.webp",alt:"Fortified pirate city and ships at dusk"},
+    geography:{title:"Skallhaven — geographic chart",image:"assets/maps/skallhaven.jpg",alt:"The disused Fishing Quay two miles west of King’s Quay, connected by the carriage road across Skallhaven",cue:"The Red Kite landed here, two miles from the king’s ship.",tactic:"Follow the road to the vault; return with the carriage or capture and sail the flagship."},
     gate:{title:"Saltbreak Gate",image:"assets/scenes/gate.webp",alt:"The harbour landing and undead gate guards",cue:"Get through the arch and run uphill. The vault is on Crown Road.",tactic:"Lever opens gate; barrels can be rolled. Bypass remaining enemies."},
     vault:{title:"Crown Vault",image:"assets/scenes/vault.webp",alt:"Iron-bound gold chests on a carriage in the treasury yard",cue:"The carriage is the prize. The brake, driver and road are visible.",tactic:"If already departed, run a rear guard at most. DC 12 brake or two cooperating heroes."},
     bridge:{title:"Chain Bridge",image:"assets/scenes/bridge.webp",alt:"A treasury carriage crossing a stone bridge beside a chain-wielding undead",cue:"Catch the carriage if here; the stairs bypass the brute if on foot.",tactic:"Carriage moves 20 feet at end of defender round unless stopped. The market steps are obvious."},
-    quay:{title:"King's Quay",image:"assets/scenes/quay.webp",alt:"Undead dockworkers carrying gold to the royal pirate flagship",cue:"Get the gold to the Red Kite at the friendly pier.",tactic:"Handcart takes 3 chests. Crane can move 1–3 chests in a cooperative action."},
-    king:{title:"The Widow's Crown",image:"assets/scenes/king.webp",alt:"Vargan Salt-Crowned guarding his ship and treasury",cue:"Take the chests and return to the Red Kite. The king does not have to die.",tactic:"Same foes as the quay, with remaining HP. Gangplank if moored; after casting off, two successful DC 12 skiff checks."},
-    extraction:{title:"The last bell",image:"assets/scenes/extraction.webp",alt:"The friendly sailing ship departing the harbour at midnight",cue:"Decide now: one last run or leave safely. Count chests aboard.",tactic:"At zero, resolve the declared action then leave. If all intended party are safe, allow early departure."}
+    quay:{title:"King's Quay",image:"assets/scenes/quay.webp",alt:"Undead dockworkers carrying gold to the royal pirate flagship",cue:"Reload the stolen carriage for the two-mile return or capture the flagship.",tactic:"Handcart takes 3 chests. Crane can move 1–3 chests in a cooperative action."},
+    king:{title:"The Widow's Crown",image:"assets/scenes/king.webp",alt:"Vargan Salt-Crowned guarding his ship and treasury",cue:"Reload the carriage or take command and sail this ship. The king does not have to die.",tactic:"Same foes as the quay, with remaining HP. Gangplank if moored; after casting off, two successful DC 12 skiff checks. To sail: DC 12 each for moorings, sails, helm (moorings already done if underway)."},
+    extraction:{title:"The last bell",image:"assets/scenes/extraction.webp",alt:"The friendly sailing ship departing the harbour at midnight",cue:"Decide now: one last cargo transfer, sailing action, or leave safely. Count secured chests on either escaping ship.",tactic:"At zero, resolve the declared action then leave. If all intended party are safe, allow early departure."}
   };
   const ENEMIES={
     deckhand:{name:"Drowned Deckhand",ac:11,hp:7,attack:"+4 · 5 slashing",note:"One hook attack; no regeneration."},
@@ -124,7 +126,7 @@
     if(!["running","paused"].includes(s.status))return s;
     if(remaining(s,now)===0)return expire(s,now);
     const t=clone(s);t.remainingMs=remaining(s,now);t.status="complete";t.deadline=null;
-    return addLog(t,"Raid ended early; Red Kite departs.",now);
+    return addLog(t,"Raid ended early; raiders depart.",now);
   }
   function pending(s,now=Date.now()){
     if(s.status==="complete")return [];
@@ -159,6 +161,7 @@
   }
   function setBox(s,boxId,location,now=Date.now()){
     if(!LOCATIONS.some(l=>l[0]===location)||!s.boxes.some(b=>b.id===boxId))return s;
+    if(location==="sailed-flagship"&&s.ship!=="escaped")throw new Error("Confirm the captured flagship has sailed first.");
     const t=clone(s),b=t.boxes.find(x=>x.id===boxId);
     if(b.location===location)return s;
     b.location=location;
@@ -166,6 +169,7 @@
   }
   function bulkBoxes(s,from,to,now=Date.now()){
     if(from===to||!LOCATIONS.some(l=>l[0]===to))return s;
+    if(to==="sailed-flagship"&&s.ship!=="escaped")throw new Error("Confirm the captured flagship has sailed first.");
     const t=clone(s);let n=0;
     t.boxes=t.boxes.map(b=>b.location===from?(n++,{...b,location:to}):b);
     return n?addLog(t,n+" chest"+(n!==1?"s":"")+" moved to "+LOCATIONS.find(l=>l[0]===to)[1],now):s;
@@ -186,10 +190,20 @@
     if(i===2&&s.convoy!=="road")return "The city bells answer each other, signalling the planned bridge crossing. Keep track of the carriage where it really is.";
     if(i===3&&!["road","bridge"].includes(s.convoy))return "A black lantern signals the convoy's expected arrival. The dock crew gathers, but the gold stays where you have left it.";
     if(i===4&&(s.ship!=="moored"||!s.boxes.some(b=>b.location==="defender-quay"||(s.convoy==="quay"&&b.location==="carriage"))))return "The order goes out to load the gold. Your actions have disrupted the evacuation; the defenders can load only what they still control.";
-    if(i===5&&s.ship!=="moored")return "The last tide is turning. The black ship is "+(s.ship==="underway"?"already underway":s.ship==="boarded"?"still contested":s.ship==="captured"?"in your hands":"unable to sail")+". The Red Kite still leaves at midnight.";
+    if(i===5&&s.ship!=="moored")return "The last tide is turning. The black ship is "+(s.ship==="underway"?"already underway":s.ship==="boarded"?"still contested":s.ship==="captured"?"in your hands":s.ship==="escaped"?"already sailed under your command":"unable to sail")+". Both ships must sail by midnight.";
     return original;
   }
-  function recovered(s){return s.boxes.filter(b=>b.location==="red-kite").length;}
+  function secured(location){return location==="red-kite"||location==="sailed-flagship";}
+  function recovered(s){return s.boxes.filter(b=>secured(b.location)).length;}
+  // The DM confirms the actual departure only after the three seamanship tasks.
+  // At expiry, the DM may explicitly confirm one action declared before zero.
+  function secureFlagship(s,now=Date.now(),lastDeclared=false){
+    if(s.ship!=="captured"||!["running","paused","expired"].includes(s.status))return s;
+    if(remaining(s,now)===0&&!lastDeclared)return s;
+    const t=clone(s);t.ship="escaped";
+    t.boxes=t.boxes.map(b=>b.location==="defender-ship"?{...b,location:"sailed-flagship"}:b);
+    return addLog(t,"Captured Widow’s Crown sailed: on-board chests secured.",now);
+  }
   function pay(s){const n=recovered(s);return 30*n+(n===6?100:0);}
   function hpFor(type,size){
     if(type==="kirsa")return size===3?27:size===6?44:35;
@@ -233,5 +247,5 @@
     t.reservesUsed++;t.reserveScenes.push(key);t.reserveAlarms=[...(t.reserveAlarms||[]),alarm];
     return addLog(t,"Pressure reserve: "+n+" deckhand(s) in "+SCENES[scene].title+".",now);
   }
-  return {KEY,PHASES,LOCATIONS,CONVOY,SHIPS,SCENES,ENEMIES,HERO_HP,newState,validState,load,save,clone,clamp,id,remaining,phase,threshold,format,midnightWindow,addLog,setDuration,start,pause,expire,complete,pending,acknowledge,setBox,bulkBoxes,cargoSummary,alarmCue,recovered,pay,hpFor,roster,addEnemy,reserve};
+  return {KEY,PHASES,LOCATIONS,CONVOY,SHIPS,SCENES,ENEMIES,HERO_HP,newState,validState,load,save,clone,clamp,id,remaining,phase,threshold,format,midnightWindow,addLog,setDuration,start,pause,expire,complete,pending,acknowledge,setBox,bulkBoxes,cargoSummary,alarmCue,secured,recovered,secureFlagship,pay,hpFor,roster,addEnemy,reserve};
 });

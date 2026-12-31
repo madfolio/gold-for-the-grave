@@ -41,3 +41,18 @@ test("no pressure reserve after end or before raid",()=>{
 });
 
 test("six-hero roster scales total enemy HP approximately with party size",()=>{const total=n=>["gate","vault","bridge","quay"].flatMap(scene=>C.roster(scene,n)).reduce((sum,e)=>sum+e.hp,0);assert.ok(total(6)/total(5)<1.25);assert.ok(total(6)>total(5));});
+
+test("capturing the flagship does not secure cargo until successful departure",()=>{
+ let s=C.start(C.newState(),START);s=C.setBox(s,1,"defender-ship");s=C.setBox(s,2,"red-kite");s=C.setBox(s,3,"party");
+ assert.equal(C.secureFlagship(s,START+40*M),s);
+ assert.throws(()=>C.setBox(s,1,"sailed-flagship"),/Confirm/);
+ s.ship="captured";assert.equal(C.recovered(s),1);
+ s=C.secureFlagship(s,START+100*M);
+ assert.equal(s.ship,"escaped");assert.equal(C.recovered(s),2);assert.equal(s.boxes[2].location,"party");assert.equal(s.boxes[3].location,"carriage");
+ s=C.acknowledge(s,1,true,START+100*M);assert.equal(s.ship,"escaped");
+});
+test("midnight deadline applies equally to the flagship; only last declared action can finish",()=>{
+ let s=C.start(C.newState(),START);s.ship="captured";s=C.setBox(s,1,"defender-ship");
+ s=C.expire(s,START+120*M);assert.equal(C.secureFlagship(s,START+120*M),s);
+ s=C.secureFlagship(s,START+120*M,true);assert.equal(C.recovered(s),1);
+});

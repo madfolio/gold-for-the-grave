@@ -59,10 +59,10 @@ function drawPhases(){
 }
 function drawCargo(){
  const n=C.recovered(state);$("recovered").textContent=n;$("cargo-bar").style.width=n/6*100+"%";$("reward").textContent=C.pay(state)+" gp reward per surviving raider";
- sel("convoy",state.convoy);sel("ship",state.ship);$("cargo").replaceChildren();
+ sel("convoy",state.convoy);sel("ship",state.ship);$("sail-flagship").disabled=state.ship!=="captured"||!["running","paused","expired"].includes(state.status);$("cargo").replaceChildren();
  const roman=["I","II","III","IV","V","VI"];
  state.boxes.forEach(b=>{
-   const root=mk("div",null,"cargo"+(b.location==="red-kite"?" secured":"")),lab=mk("label","Chest "+roman[b.id-1]+" · 500 gp"),select=mk("select");select.id="chest-"+b.id;lab.htmlFor=select.id;opts(select,C.LOCATIONS);select.value=b.location;select.addEventListener("change",()=>mutate(s=>C.setBox(s,b.id,select.value)));root.append(lab,select);$("cargo").append(root);
+   const root=mk("div",null,"cargo"+(C.secured(b.location)?" secured":"")),lab=mk("label","Chest "+roman[b.id-1]+" · 500 gp"),select=mk("select");select.id="chest-"+b.id;lab.htmlFor=select.id;opts(select,C.LOCATIONS);select.value=b.location;select.addEventListener("change",()=>mutate(s=>C.setBox(s,b.id,select.value)));root.append(lab,select);$("cargo").append(root);
  });
 }
 function drawScene(){
@@ -120,7 +120,12 @@ $("pause").addEventListener("click",()=>mutate(s=>C.pause(s)));
 $("finish").addEventListener("click",()=>{if(confirm("Confirm that the crew is safely aboard and chooses to depart early? Only secured chests count."))mutate(s=>C.complete(s));});
 $("reset").addEventListener("click",()=>{if(confirm("Reset countdown, all cargo, HP, notes and encounter state for a new raid?")){state=C.newState();save();}});
 $("convoy").addEventListener("change",()=>{state.convoy=$("convoy").value;log("Carriage: "+C.CONVOY.find(x=>x[0]===state.convoy)[1]);save();});
-$("ship").addEventListener("change",()=>{state.ship=$("ship").value;log("Widow's Crown: "+C.SHIPS.find(x=>x[0]===state.ship)[1]);save();});
+$("ship").addEventListener("change",()=>{if($("ship").value==="escaped"){sel("ship",state.ship);err("Use Confirm captured flagship sailed after the crew tasks.");return;}state.ship=$("ship").value;log("Widow's Crown: "+C.SHIPS.find(x=>x[0]===state.ship)[1]);save();});
+$("sail-flagship").addEventListener("click",()=>{
+ const last=C.remaining(state)===0;
+ const msg=last?"Confirm the final sailing action was declared before midnight and succeeded? No additional action is allowed.":"Confirm moorings, sails and helm are complete and the captured flagship is sailing safely?";
+ if(confirm(msg))mutate(s=>C.secureFlagship(s,Date.now(),last));
+});
 $("bulk").addEventListener("click",()=>mutate(s=>C.bulkBoxes(s,$("bulk-from").value,$("bulk-to").value)));
 $("scene").addEventListener("change",()=>change(t=>{t.scene=$("scene").value;const map={gate:"gate",vault:"vault",bridge:"bridge",quay:"quay",king:"quay"};if(map[t.scene])sel("roster-select",map[t.scene]);}));
 $("reveal").addEventListener("click",()=>{state.publicScene=state.scene;log("Player reveal: "+C.SCENES[state.scene].title);save();});

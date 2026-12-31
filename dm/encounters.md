@@ -25,8 +25,8 @@ If they stop for a breather, update the convoy as the alarms pass. Ask whether f
 **Approximate footprint:** 50 × 40 ft. See map A. One road exit, one gate lever, one visible service stair. The gate is partly raised and already damaged by the fleet; no perfect chokepoint.
 
 **Start positions**
-- PCs on and beside the landing ramp (south edge).
-- 1–2 deckhands on the ramp's edge; remaining deckhands grouped near the gate. 
+- PCs approach from the fishing road and the footbridge over the tidal ditch (south edge); the Red Kite remains at the disused fishing quay outside the walls.
+- 1–2 deckhands at the outer end of the footbridge; remaining deckhands grouped near the gate. 
 - Guard directly inside the arch.
 - Levers and debris are obvious, no Perception check.
 
@@ -41,7 +41,7 @@ If they stop for a breather, update the convoy as the alarms pass. Ask whether f
 | Damaged portcullis | Two adjacent PCs spend an action each to force the damaged opening enough for one at a time; or lift with DC 14 Athletics and an action. |
 | Broken barrels | Half cover while crouched; as an action roll one down the lane. Up to two adjacent deckhands make DC 12 Dex saves or take 5 bludgeoning and fall prone. |
 | Service stair | Normal movement but narrow; climb without a check. Lets a PC reach the arch's inner side. |
-| Wet ramp / shore | Difficult terrain on the edge. If knocked into shallow water, climb back using 10 ft movement, no roll in calm conditions. |
+| Tidal ditch / footbridge | Difficult terrain on the edge. If knocked into shallow water, climb back using 10 ft movement, no roll in calm conditions. |
 
 **Reward:** Automatic access to Crown Road; no waiting for a key.
 
@@ -59,7 +59,7 @@ If they stop for a breather, update the convoy as the alarms pass. Ask whether f
 - Kirsa directs deckhands to drive players away from the carriage. The driver may use the first round to climb aboard; if the clock has not reached departure, the carriage is held in place waiting for the royal signal.
 - PCs can seize the brake as described in the timing rules; two cooperating heroes make this automatic.
 - If Alarm I fires while the party is fighting, the driver begins to move if not physically stopped. PCs on it move with it. After it leaves the yard, remaining PCs can pursue.
-- If the convoy is captured and the PCs drive it downhill to their ship, give them a short rearguard counterattack from the remaining pirate escorts, not a fresh full encounter.
+- If the convoy is captured, the PCs can return through Saltbreak Gate to the distant fishing quay. Use only the surviving guards at the relevant major return obstacle; never respawn the whole encounter.
 
 | Terrain | Resolution |
 |---|---|
@@ -91,7 +91,7 @@ There are no chests in the yard. Use the rear guard composition at most, or skip
 |---|---|
 | Bridge parapets | Half cover from attacks across them; a shove over the edge puts a creature in the canal 10 ft below. Target takes 3 bludgeoning on impact with water/debris, then may swim to visible stairs. |
 | Wet cobbles | Not difficult terrain except where broken crates are marked. No routine slipping checks. |
-| Market Steps | Narrow stair parallel to bridge. One round of normal movement to enter and emerge at the far end; a PC with two chests needs one additional round due to reduced speed. No check. The carriage cannot use it. |
+| Market Steps | Narrow stair parallel to bridge. One round of normal movement to enter and emerge at the far end; a PC carrying a chest alone needs one additional round due to reduced speed. No check. The carriage cannot use it. |
 | Chain pulley | An obvious support for a small cargo winch. Adjacent PC can spend an action to drop an empty suspended crate into a space, creating a 5 ft obstacle; one creature underneath makes DC 12 Dex save or takes 6 bludgeoning. |
 | Water rescue | Nearby ladder or swim to stair. A PC can throw a rope as an action, allowing the swimmer to climb with normal movement. No automatic drowning. |
 
@@ -101,15 +101,15 @@ There are no chests in the yard. Use the rear guard composition at most, or skip
 
 ## D — King's Quay
 
-**Approximate footprint:** 70 × 50 ft quay, crane, stair to street, rope bridge/gangplank of enemy ship, handcart, secured receiving area of the friendly ship one short pier away. See map D.
+**Approximate footprint:** 70 × 50 ft royal quay, crane, road to Chain Bridge, rope bridge/gangplank of enemy ship, handcart and a six-person skiff. No friendly ship here. See map D.
 
-**Start positions:** King and deckhands around the loading area or already aboard the ship. If he is aboard, show him directing the loading from the rail. The Red Kite's crew is down the friendly pier, ready to receive cargo. Chests use their actual tracked locations.
+**Start positions:** King and deckhands around the loading area or already aboard the ship. If he is aboard, show him directing the loading from the rail. The Red Kite is moored two miles away by road at the abandoned fishing quay, on the far side of the city. Chests use their actual tracked locations.
 
 **Run the fight**
 - PCs can fight the pirate king, secure a chest, or push for the ship. Vargan prioritises blocking access to the last chests.
 - Deckhands may move accessible gold with an action instead of attacking. This makes the defenders' goal visible and gives players a chance to intercept.
 - At the loading alarm, any eligible chests still under enemy control are transferred only if loading is not being actively prevented. If players are grappling the loading team or have captured the wagon, mark that alarm handled manually. The timer is not a magical teleport.
-- A PC can make a dash from the crane to the Red Kite's receiving zone, but navigation is complicated by cargo. Allow the friendly crew to take gold immediately on contact.
+- Players can use the crane and handcart to reload the captured carriage, then drive back through the city, or take the flagship and sail it. Point to the clear uphill road toward Chain Bridge.
 
 | Terrain | Resolution |
 |---|---|
@@ -119,7 +119,7 @@ There are no chests in the yard. Use the rear guard composition at most, or skip
 | Gangplank | 5 ft wide; use normal movement. A guard holding it may be shoved, bypassed via crane or approached by skiff. |
 | Low pier rail | Falling into water places PC 5 ft down, swim or climb nearby ladders using normal movement. No automatic loss of a chest: it floats briefly in its iron-bound timber box, can be recovered with an action by an adjacent swimmer or boat. If it disappears out of reach, mark Lost and describe it. |
 
-**Alternative early victory:** If all gold is in party custody and an unopposed route to the Red Kite is already secured, the party may dash to extraction. One visible interception attempt by the king's guard is enough if plausible. Avoid a new mandatory fight.
+**Alternative early victory:** If all gold is in party custody, they can reload the captured carriage and return through the city. Run only plausible major obstacles on the way back, not a new boss or repeated encounter.
 
 ## E — Boarding the Widow's Crown
 
@@ -127,26 +127,26 @@ Use **the same final encounter roster** as King's Quay, with the same surviving 
 
 **If moored:** Gangplank reaches the forward half of the main deck. A second rope ladder hangs at the stern. Climbing it is normal movement with 5 extra ft. 
  
-**If underway:** The skiff pursuit is explicit. Two cumulative DC 12 successes from active PCs (Athletics, water vehicles or Survival), each an action; an ally can Help. If successful, the skiff comes alongside aft and the party enters the deck scene. There is no compulsory fight against a new crew on the skiff. The boss and chests remain where the trackers place them.
+**If underway:** The skiff is moored at King’s Quay. Pursuit is explicit. Two cumulative DC 12 successes from active PCs (Athletics, water vehicles or Survival), each an action; an ally can Help. If successful, the skiff comes alongside aft and the party enters the deck scene. There is no compulsory fight against a new crew on the skiff. The boss and chests remain where the trackers place them.
 
 **Deck layout** (see tactical map E):
 - Aft helm and ladder to launch, captains' rail.
 - Main mast, rigging, crates and cargo hatch.
 - Chests on or near hatch. No locked compartment puzzle. If the defenders put them below deck, an open ladder leads straight into the hold; one additional move takes the PC to them. 
-- One launch at the stern capable of transferring the group and all six boxes in a single trip. If the PCs control the helm, the vessel can also be brought alongside the Red Kite; either costs a round of control by one PC, and the party then carries or transfers the gold normally.
+- One launch at the stern capable of returning the party and cargo to King’s Quay for reloading the carriage. If they want to escape on the flagship itself, they must succeed at the moorings, sails and helm tasks in the timing guide.
 
 | Deck feature | Use |
 |---|---|
 | Rigging | Climb with half movement. DC 12 Acrobatics to swing 15 ft as movement; failure stops you on the departure square (no gratuitous fall). |
 | Hatch | Open; movement to the hold consumes an additional 10 ft. PCs can bring out chests one by one. |
-| Helm | An adjacent PC with an action can take it if not physically opposed. A water vehicle proficiency gives advantage on a contested control check. |
+| Helm / sail / moorings | Three DC 12 seamanship tasks to sail the captured vessel (see timing). Each is one action; roles can work in parallel. An underway ship has already released its moorings. |
 | Rails | Half cover versus below-deck or distant ranged attacks. A shoved creature in the water can climb a rope ladder. |
 | Launch | Adjacent PC action lowers the ready launch if not opposed. Board/transfer normally. No new navigation puzzle. |
 
-**Victory on deck:** If the king falls, ordinary unengaged crew lose their will to protect him. Any surviving independent quartermaster tries to flee. The party can cleanly secure cargo instead of spending multiple rounds hunting remaining minions. Show the route back to the Red Kite.
+**Victory on deck:** If the king falls, ordinary unengaged crew lose their will to protect him. Any surviving independent quartermaster tries to flee. The party can cleanly secure cargo instead of spending multiple rounds hunting remaining minions. Give the explicit choice: transfer cargo back to the captured carriage or crew and sail the flagship.
 
-## F — Extraction wharf
+## F — Disused Fishing Quay
 
-The friendly crew of the Red Kite take the chests automatically on entering the receiving zone. Stop the mission clock early if the party has chosen to sail while safely aboard. If the king still lives and has a direct route, his guard might make a last attempt to block the gangplank, using any existing surviving enemies and no additional stacked waves. Optional last stands are never required for cargo already safely delivered.
+The carriage arrives at the isolated western fishing quay after the road journey. The friendly crew of the Red Kite takes chests automatically on entering the receiving zone. Stop the mission clock early if the party has chosen to sail while safely aboard. Chain Bridge and Saltbreak Gate are the major return obstacles when relevant; do not force a new third fight at extraction. If an existing pursuing foe is already present, resolve that foe, not a new mandatory last stand. Alternatively, finish the mission when the player-controlled Widow’s Crown sails with the gold.
 
-**When the timer hits zero, resolve the last declared action.** Count gold aboard. The tide closes the scene; enemies and PCs outside the ship have their fates resolved afterward. Do not prolong the timer arbitrarily. The pressure mattered precisely because the deadline was real.
+**When the timer hits zero, resolve the last declared action.** Count gold aboard the departing friendly ship or the successfully sailed flagship. The tide closes the scene; enemies and PCs outside the ship have their fates resolved afterward. Do not prolong the timer arbitrarily. The pressure mattered precisely because the deadline was real.
